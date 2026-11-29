@@ -132,7 +132,6 @@
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
     environment.systemPackages = with pkgs; [      
-     adwsteamgtk
      ardour
      cava
      (pkgs.catppuccin-sddm.override {
@@ -146,7 +145,6 @@
      extremetuxracer
      fastfetch
      gcc
-     #gimp
      git
      github-cli
      gparted
@@ -163,10 +161,8 @@
      links2
      python3
      qbittorrent
-     #lmms
      micro
      pfetch
-     rpcs3
      supertux
      supertuxkart
      tty-clock
