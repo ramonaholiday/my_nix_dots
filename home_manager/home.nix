@@ -9,7 +9,7 @@
   programs.bash = {
   	enable = true;
   	shellAliases = {
-  		btw = "hyfetch";
+  		btw = "clear && hyfetch";
   	};
   };
 }
