@@ -150,12 +150,12 @@
      gparted
      htop
      hyfetch
+     inkscape
      jq
      kdePackages.kamoso
      kdePackages.kdenlive
      kdePackages.kmines
      kitty
-     krita
      libreoffice
      librewolf
      links2
