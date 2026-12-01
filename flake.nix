@@ -9,12 +9,17 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    #Fjord Launcher Unlocked
+    fjordlauncher = {
+          url = "github:hero-persson/FjordLauncherUnlocked";
+        };
   };
 
   outputs = {
     self,
     nixpkgs,
     home-manager,
+    fjordlauncher,
     ...
   } @ inputs: let
     inherit (self) outputs;
@@ -26,7 +31,6 @@
         modules = [
           ./nixos/configuration.nix
           home-manager.nixosModules.home-manager
-
           {
             home-manager.useUserPackages = true;
             home-manager.users.asusx515ea.home.stateVersion = "26.05";
@@ -34,6 +38,12 @@
               ./home_manager/home.nix
             ];
           }
+          (
+          	{pkgs, ...}:
+          	{
+          		environment.systemPackages = [ fjordlauncher.packages.${pkgs.system}.fjordlauncher ];
+          	}
+          )
          ];
        };
       };
