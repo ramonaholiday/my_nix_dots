@@ -53,13 +53,14 @@
   wayland.enable = true;
   };
   services.desktopManager.plasma6.enable = true;
+  services.displayManager.defaultSession = "niri";
 
   # Enable the Niri Wayland Compositor.
-  /*programs.niri.enable = true;
-  security.polkit.enable = true;
+  programs.niri.enable = true;
+  programs.waybar.enable = true;
+  /* security.polkit.enable = true;
   services.gnome.gnome-keyring.enable = true;
-  security.pam.services.swaylock = {};
-  programs.waybar.enable = true; */
+  security.pam.services.swaylock = {}; */
   
   # Configure keymap in X11
   services.xserver.xkb = {
@@ -102,10 +103,6 @@
   };
   programs.obs-studio.enableVirtualCamera = true;
 
-  # Enable touchpad support (enabled default in most desktopManager).
-  # services.libinput.enable = true;
-
-  # Define a user account. Don't forget to set a password with ‘passwd’.
   users.users."asusx515ea" = {
     isNormalUser = true;
     description = "Asus X515EA";
@@ -125,7 +122,7 @@
     localNetworkGameTransfers.openFirewall = true; # Open ports in the firewall for Steam Local Network Game Transfers
   };
 
-    environment.systemPackages = with pkgs; [
+  environment.systemPackages = with pkgs; [
     alacritty
     ardour
     cava
@@ -150,14 +147,13 @@
     kdePackages.kamoso
     kdePackages.kdenlive
     kdePackages.kmines
-    krita
     kitty
+    krita
     libreoffice
     librewolf
     links2
     mako
     micro
-    python3
     pfetch
     qbittorrent
     supertux
@@ -175,15 +171,18 @@
     wine
     xwayland-satellite
    ];
-    fonts.packages = with pkgs; [
-    	nerd-fonts.iosevka
+   
+  fonts.packages = with pkgs; [
+    nerd-fonts.iosevka
     ];
-   programs.nix-ld.enable = true;
-   programs.nix-ld.libraries = with pkgs; [
-     zulu27
+    
+  programs.nix-ld.enable = true;
+  programs.nix-ld.libraries = with pkgs; [
+    python3
+    zulu27
    	# Add any missing dynamic libraries for unpackaged programs.
    ];
 
   system.stateVersion = "26.05"; # Do not modify this.
-
+  
 }
