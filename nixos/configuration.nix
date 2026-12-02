@@ -54,6 +54,13 @@
   };
   services.desktopManager.plasma6.enable = true;
 
+  # Enable the Niri Wayland Compositor.
+  /*programs.niri.enable = true;
+  security.polkit.enable = true;
+  services.gnome.gnome-keyring.enable = true;
+  security.pam.services.swaylock = {};
+  programs.waybar.enable = true; */
+  
   # Configure keymap in X11
   services.xserver.xkb = {
     layout = "us";
@@ -79,8 +86,6 @@
     alsa.enable = true;
     alsa.support32Bit = true;
     pulse.enable = true;
-    # If you want to use JACK applications, uncomment this
-    # jack.enable = true;
   };
 
   # Enable OBS Studio
@@ -109,12 +114,6 @@
     ];
   };
 
-  # Enable Thunderbird
-  programs.thunderbird.enable = false;
-
-  # Install firefox.
-  programs.firefox.enable = false;
-
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
 
@@ -126,53 +125,55 @@
     localNetworkGameTransfers.openFirewall = true; # Open ports in the firewall for Steam Local Network Game Transfers
   };
 
-  # Enable Flatpak.
-  services.flatpak.enable = true;
-
-  # List packages installed in system profile.
-  # You can use https://search.nixos.org/ to find more packages (and options).
-    environment.systemPackages = with pkgs; [      
-     ardour
-     cava
-     (pkgs.catppuccin-sddm.override {
-           flavor = "mocha";
-           accent = "mauve";
-         })
-     cbonsai
-     cmatrix
-     cowsay
-     durdraw
-     extremetuxracer
-     fastfetch
-     gcc
-     git
-     github-cli
-     gparted
-     htop
-     hyfetch
-     jq
-     kdePackages.kamoso
-     kdePackages.kdenlive
-     kdePackages.kmines
-     krita
-     kitty
-     libreoffice
-     librewolf
-     links2
-     python3
-     qbittorrent
-     micro
-     pfetch
-     supertux
-     supertuxkart
-     tty-clock
-     unzip
-     vesktop
-     vim
-     vlc
-     vmpk
-     wget
-     wine
+    environment.systemPackages = with pkgs; [
+    alacritty
+    ardour
+    cava
+    (pkgs.catppuccin-sddm.override {
+          flavor = "mocha";
+          accent = "mauve";
+        })
+    cbonsai
+    cmatrix
+    cowsay
+    durdraw
+    extremetuxracer
+    fastfetch
+    fuzzel
+    gcc
+    git
+    github-cli
+    gparted
+    htop
+    hyfetch
+    jq
+    kdePackages.kamoso
+    kdePackages.kdenlive
+    kdePackages.kmines
+    krita
+    kitty
+    libreoffice
+    librewolf
+    links2
+    mako
+    micro
+    python3
+    pfetch
+    qbittorrent
+    supertux
+    supertuxkart
+    swaybg
+    swayidle
+    swaylock
+    tty-clock
+    unzip
+    vesktop
+    vim
+    vlc
+    vmpk
+    wget
+    wine
+    xwayland-satellite
    ];
     fonts.packages = with pkgs; [
     	nerd-fonts.iosevka
