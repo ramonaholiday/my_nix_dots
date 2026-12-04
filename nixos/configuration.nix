@@ -1,37 +1,24 @@
-# Edit this configuration file to define what should be installed on
-# your system. Help is available in the configuration.nix(5) man page, on
-# https://search.nixos.org/options and in the NixOS manual (`nixos-help`).
-
 { config, pkgs, ... }:
 
 {
   imports =
-    [ # Include the results of the hardware scan.
+    [
       ./hardware-configuration.nix
     ];
 
-  # Use the systemd-boot EFI boot loader.
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
 
 
-  networking.hostName = "nixos"; # Define your hostname.
-  # networking.wireless.enable = true;  # Enables wireless support via wpa_supplicant.
+  networking.hostName = "nixos";
 
-  # Configure network proxy if necessary
   # networking.proxy.default = "http://user:password@proxy:port/";
   # networking.proxy.noProxy = "127.0.0.1,localhost,internal.domain";
 
-  # Enable flakes.
-  nix.settings.experimental-features = [ "nix-command" "flakes" ];
-
-  # Enable networking
   networking.networkmanager.enable = true;
 
-  # Set your time zone.
   time.timeZone = "Europe/Bucharest";
 
-  # Select internationalisation properties.
   i18n.defaultLocale = "en_US.UTF-8";
 
   i18n.extraLocaleSettings = {
@@ -46,32 +33,29 @@
     LC_TIME = "en_US.UTF-8";
   };
 
-  # Enable the KDE Plasma Desktop Environment.
   services.displayManager.sddm = {
   enable = true;
   theme = "catppuccin-mocha-mauve";
   wayland.enable = true;
   };
   services.desktopManager.plasma6.enable = true;
-  services.displayManager.defaultSession = "niri";
+  services.displayManager.defaultSession = "hyprland";
 
-  # Enable the Niri Wayland Compositor.
-  programs.niri.enable = true;
-  programs.waybar.enable = true;
-  /* security.polkit.enable = true;
-  services.gnome.gnome-keyring.enable = true;
-  security.pam.services.swaylock = {}; */
+    programs.hyprland = {
+      enable = true;
+      withUWSM = true;
+      xwayland.enable = true;
+    };
+    wayland.windowManager.hyprland.systemd.enable = false;
+    security.pam.services.swaylock = {};
   
-  # Configure keymap in X11
   services.xserver.xkb = {
     layout = "us";
     variant = "";
   };
 
-  # Enable CUPS to print documents.
   services.printing.enable = true;
 
-  # Enable Bluetooth.
   services.blueman.enable = true;
   hardware.bluetooth = {
     enable = true;
@@ -79,7 +63,6 @@
   };
 
 
-  # Enable sound with pipewire.
   services.pulseaudio.enable = false;
   security.rtkit.enable = true;
   services.pipewire = {
@@ -89,14 +72,13 @@
     pulse.enable = true;
   };
 
-  # Enable OBS Studio
   programs.obs-studio = {
       enable = true;
     plugins = with pkgs.obs-studio-plugins; [
       wlrobs
       obs-backgroundremoval
       obs-pipewire-audio-capture
-      obs-vaapi #optional AMD hardware acceleration
+      obs-vaapi
       obs-gstreamer
       obs-vkcapture
     ];
@@ -111,25 +93,19 @@
     ];
   };
 
-  # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
 
-  # Enables Steam
   programs.steam = {
     enable = true;
-    remotePlay.openFirewall = true; # Open ports in the firewall for Steam Remote Play
-    dedicatedServer.openFirewall = true; # Open ports in the firewall for Source Dedicated Server
-    localNetworkGameTransfers.openFirewall = true; # Open ports in the firewall for Steam Local Network Game Transfers
+    remotePlay.openFirewall = true;
+    dedicatedServer.openFirewall = true;
+    localNetworkGameTransfers.openFirewall = true;
   };
 
   environment.systemPackages = with pkgs; [
-    alacritty
     ardour
+    brightnessctl
     cava
-    (pkgs.catppuccin-sddm.override {
-          flavor = "mocha";
-          accent = "mauve";
-        })
     cbonsai
     cmatrix
     cowsay
@@ -143,6 +119,13 @@
     gparted
     htop
     hyfetch
+    hypridle
+    hyprlock
+    hyprpaper
+    hyprpicker
+    hyprpolkitagent
+    hyprshutdown
+    hyprsunset
     jq
     kdePackages.kamoso
     kdePackages.kdenlive
@@ -156,9 +139,9 @@
     micro
     pfetch
     qbittorrent
+    rofi
     supertux
     supertuxkart
-    swaybg
     swayidle
     swaylock
     tty-clock
@@ -170,6 +153,10 @@
     wget
     wine
     xwayland-satellite
+    (pkgs.catppuccin-sddm.override {
+          flavor = "mocha";
+          accent = "mauve";
+        })
    ];
    
   fonts.packages = with pkgs; [
@@ -183,6 +170,6 @@
    	# Add any missing dynamic libraries for unpackaged programs.
    ];
 
-  system.stateVersion = "26.05"; # Do not modify this.
+  system.stateVersion = "26.05";
   
 }

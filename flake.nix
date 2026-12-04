@@ -1,18 +1,18 @@
 {
-  description = "Ramona's NixOS flake config";
+  description = "Ramona's NixOS flake";
 
   inputs = {
-    # Nixpkgs
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
-    # Home manager
+    
     home-manager = {
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    #Fjord Launcher Unlocked
+    
     fjordlauncher = {
           url = "github:hero-persson/FjordLauncherUnlocked";
         };
+    
   };
 
   outputs = {
@@ -27,7 +27,6 @@
     nixosConfigurations = {
       nixos = nixpkgs.lib.nixosSystem {
         specialArgs = {inherit inputs outputs;};
-        # > Our main nixos configuration file <
         modules = [
           ./nixos/configuration.nix
           home-manager.nixosModules.home-manager
