@@ -21,7 +21,4 @@
   		exec uwsm start -S hyprland-uwsm.desktop
   	fi
   '';
-  wayland.windowManager.hyprland = {
-      systemd.enable = false;
-    };
 }
