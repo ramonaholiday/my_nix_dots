@@ -13,7 +13,7 @@
   		edit-config = "cd ~/my_nix_dots && micro nixos/configuration.nix";
   		edit-flake = "cd ~/my_nix_dots && micro flake.nix";
   		edit-home = "cd ~/my_nix_dots && micro home_manager/home.nix";
-  		
+  		edit-hyprland = "micro ~/.config/hypr/hyprland.lua";
   	};
   };
 }
