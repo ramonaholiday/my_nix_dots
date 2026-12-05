@@ -1,3 +1,4 @@
+
 { config, pkgs, ... }:
 
 {
@@ -9,6 +10,7 @@
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
 
+  nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
   networking.hostName = "nixos";
 
@@ -47,6 +49,7 @@
       xwayland.enable = true;
     };
     security.pam.services.swaylock = {};
+    programs.waybar.enable = true;
 
   services.xserver.xkb = {
     layout = "us";
@@ -111,7 +114,6 @@
     durdraw
     extremetuxracer
     fastfetch
-    fuzzel
     gcc
     git
     github-cli
@@ -119,6 +121,7 @@
     htop
     hyfetch
     hypridle
+    hyprlauncher
     hyprlock
     hyprpaper
     hyprpicker
