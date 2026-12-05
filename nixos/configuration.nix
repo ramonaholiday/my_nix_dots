@@ -46,9 +46,8 @@
       withUWSM = true;
       xwayland.enable = true;
     };
-    wayland.windowManager.hyprland.systemd.enable = false;
     security.pam.services.swaylock = {};
-  
+
   services.xserver.xkb = {
     layout = "us";
     variant = "";
@@ -158,11 +157,11 @@
           accent = "mauve";
         })
    ];
-   
+
   fonts.packages = with pkgs; [
     nerd-fonts.iosevka
     ];
-    
+
   programs.nix-ld.enable = true;
   programs.nix-ld.libraries = with pkgs; [
     python3
@@ -171,5 +170,5 @@
    ];
 
   system.stateVersion = "26.05";
-  
+
 }
