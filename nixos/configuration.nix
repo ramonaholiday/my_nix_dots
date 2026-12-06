@@ -105,6 +105,7 @@
   };
 
   environment.systemPackages = with pkgs; [
+    adwsteamgtk
     ardour
     brightnessctl
     cava
@@ -139,6 +140,7 @@
     links2
     mako
     micro
+    noctalia
     pfetch
     qbittorrent
     rofi
