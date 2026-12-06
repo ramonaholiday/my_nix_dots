@@ -1,5 +1,5 @@
 
-{ config, pkgs, ... }:
+{ config, pkgs, inputs, ... }:
 
 {
   imports =
@@ -129,6 +129,7 @@
     hyprpolkitagent
     hyprshutdown
     hyprsunset
+    inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
     jq
     kdePackages.kamoso
     kdePackages.kdenlive
@@ -140,7 +141,6 @@
     links2
     mako
     micro
-    noctalia
     pfetch
     qbittorrent
     rofi

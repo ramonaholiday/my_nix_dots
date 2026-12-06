@@ -1,4 +1,4 @@
-{pkgs, ...}:
+{ inputs, pkgs, ... }:
 
 {
   programs.git = {
@@ -6,6 +6,7 @@
       settings.user.name = "Ramona";
       settings.user.email = "ramona@git.com";
   };
+  
   programs.bash = {
   	enable = true;
   	shellAliases = {
@@ -16,5 +17,6 @@
   		edit-hyprland = "micro ~/.config/hypr/hyprland.lua";
   	};
   };
+  
   services.hyprpolkitagent.enable = true;
 }
