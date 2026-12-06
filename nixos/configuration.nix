@@ -153,7 +153,9 @@
     vlc
     vmpk
     wget
+    wl-clipboard
     wine
+    xdg-desktop-portal-hyprland
     xwayland-satellite
     (pkgs.catppuccin-sddm.override {
           flavor = "mocha";

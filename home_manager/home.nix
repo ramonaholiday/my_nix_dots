@@ -16,4 +16,5 @@
   		edit-hyprland = "micro ~/.config/hypr/hyprland.lua";
   	};
   };
+  services.hyprpolkitagent.enable = true;
 }
