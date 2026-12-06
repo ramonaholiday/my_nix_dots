@@ -56,7 +56,7 @@
             	
             	        wallpaper = {
             	          enabled = true;
-            	          default.path = "~/Pictures/osx2.png";
+            	          default.path = "~/Pictures/osx2.jpg";
             	        };
             	      };
             	    };

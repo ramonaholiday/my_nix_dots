@@ -49,7 +49,7 @@
       xwayland.enable = true;
     };
     security.pam.services.swaylock = {};
-    programs.waybar.enable = true;
+    # programs.waybar.enable = true;
 
   services.xserver.xkb = {
     layout = "us";
@@ -107,6 +107,7 @@
   environment.systemPackages = with pkgs; [
     adwsteamgtk
     ardour
+    bat
     brightnessctl
     cava
     cbonsai
@@ -130,7 +131,6 @@
     hyprshutdown
     hyprsunset
     inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
-    jq
     kdePackages.kamoso
     kdePackages.kdenlive
     kdePackages.kmines
@@ -149,7 +149,6 @@
     swayidle
     swaylock
     tty-clock
-    unzip
     vesktop
     vim
     vlc
@@ -171,11 +170,12 @@
 
   programs.nix-ld.enable = true;
   programs.nix-ld.libraries = with pkgs; [
+    jq
     python3
+    unzip
     zulu27
    	# Add any missing dynamic libraries for unpackaged programs.
    ];
 
   system.stateVersion = "26.05";
-
 }
