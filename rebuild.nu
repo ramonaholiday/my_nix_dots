@@ -31,7 +31,7 @@ def "main" [
       $rebuild_nix = true
   }
   if $rebuild_nix {
-    nix flake update
+    nix flake update nixpkgs home-manager
     sudo nixos-rebuild switch --flake .
   }
   mut commit_message = ""
