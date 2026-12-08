@@ -16,7 +16,9 @@
   		edit-home = "cd ~/my_nix_dots && micro home_manager/home.nix";
   		edit-hyprland = "micro ~/.config/hypr/hyprland.lua";
   	};
+  initExtra = ''
+  	export PS1='\u in \w \\$ '
+  '';
   };
-  
   services.hyprpolkitagent.enable = true;
 }
