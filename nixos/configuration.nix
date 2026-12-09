@@ -136,6 +136,7 @@
     kdePackages.kmines
     kitty
     krita
+    lavat
     libreoffice
     librewolf
     links2
