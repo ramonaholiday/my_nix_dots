@@ -20,5 +20,8 @@
   	export PS1=' \w $ '
   '';
   };
+  imports = [
+  	./kitty.nix
+  ];
   services.hyprpolkitagent.enable = true;
 }
