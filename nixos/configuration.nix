@@ -141,7 +141,6 @@
     links2
     mako
     micro
-    neovim
     pfetch
     qbittorrent
     rofi
