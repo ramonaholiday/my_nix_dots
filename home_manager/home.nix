@@ -17,7 +17,7 @@
   		edit-hyprland = "micro ~/.config/hypr/hyprland.lua";
   	};
   initExtra = ''
-  	export PS1='\w > '
+  	export PS1=' \w $ '
   '';
   };
   services.hyprpolkitagent.enable = true;
