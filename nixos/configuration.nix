@@ -140,7 +140,6 @@
     librewolf
     links2
     mako
-    mastodon
     micro
     pfetch
     qbittorrent
