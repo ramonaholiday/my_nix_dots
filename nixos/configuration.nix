@@ -107,7 +107,6 @@
   environment.systemPackages = with pkgs; [
     adwsteamgtk
     ardour
-    bat
     brightnessctl
     cava
     cbonsai
@@ -150,6 +149,7 @@
     supertuxkart
     swayidle
     swaylock
+    tree
     tty-clock
     vesktop
     vim
