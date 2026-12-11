@@ -155,8 +155,9 @@
     vlc
     vmpk
     wget
-    wl-clipboard
     wine
+    wl-clipboard
+    wofi
     xdg-desktop-portal-hyprland
     xwayland-satellite
     (pkgs.catppuccin-sddm.override {
