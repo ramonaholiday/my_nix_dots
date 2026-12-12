@@ -1,6 +1,4 @@
-
 { config, pkgs, inputs, ... }:
-
 {
   imports =
     [
@@ -143,6 +141,7 @@
     mako
     micro
     pfetch
+    pipes
     qbittorrent
     rofi
     supertux
