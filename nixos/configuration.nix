@@ -106,6 +106,7 @@
 
   environment.systemPackages = with pkgs; [
     adwsteamgtk
+    anyrun
     ardour
     brightnessctl
     cava

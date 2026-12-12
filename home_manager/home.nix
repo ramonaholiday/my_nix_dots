@@ -22,6 +22,7 @@
   };
   imports = [
   	./kitty.nix
+  	./anyrun.nix
   ];
   services.hyprpolkitagent.enable = true;
 }
