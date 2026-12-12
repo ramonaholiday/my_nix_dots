@@ -143,6 +143,7 @@
     libreoffice
     librewolf
     links2
+    luciole
     mako
     micro
     pfetch
