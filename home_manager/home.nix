@@ -21,8 +21,10 @@
   '';
   };
   imports = [
-  	./kitty.nix
   	./anyrun.nix
+  	./hypr.nix
+  	./kitty.nix
+  	./micro.nix
   ];
   services.hyprpolkitagent.enable = true;
 }
