@@ -117,6 +117,7 @@
     gcc
     git
     github-cli
+    gnome-boxes
     gparted
     htop
     hyfetch
