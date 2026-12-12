@@ -150,6 +150,7 @@
     pfetch
     qbittorrent
     rofi
+    sl
     supertux
     supertuxkart
     swayidle
