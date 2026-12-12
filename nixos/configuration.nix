@@ -142,7 +142,6 @@
     mako
     micro
     pfetch
-    pipes
     qbittorrent
     rofi
     supertux
