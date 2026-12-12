@@ -1,11 +1,14 @@
 { config, pkgs, inputs, ... }:
+
 {
+
   imports =
     [
       ./hardware-configuration.nix
     ];
 
   boot.loader.systemd-boot.enable = true;
+
   boot.loader.efi.canTouchEfiVariables = true;
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
@@ -13,6 +16,7 @@
   networking.hostName = "nixos";
 
   # networking.proxy.default = "http://user:password@proxy:port/";
+
   # networking.proxy.noProxy = "127.0.0.1,localhost,internal.domain";
 
   networking.networkmanager.enable = true;
@@ -38,7 +42,9 @@
   theme = "catppuccin-mocha-mauve";
   wayland.enable = true;
   };
+  
   services.desktopManager.plasma6.enable = true;
+
   services.displayManager.defaultSession = "hyprland";
 
     programs.hyprland = {
@@ -61,7 +67,6 @@
     enable = true;
     powerOnBoot = false;
   };
-
 
   services.pulseaudio.enable = false;
   security.rtkit.enable = true;
@@ -117,7 +122,6 @@
     gcc
     git
     github-cli
-    gnome-boxes
     gparted
     htop
     hyfetch
@@ -171,6 +175,7 @@
     ];
 
   programs.nix-ld.enable = true;
+
   programs.nix-ld.libraries = with pkgs; [
     jq
     python3
@@ -180,4 +185,5 @@
    ];
 
   system.stateVersion = "26.05";
+
 }
