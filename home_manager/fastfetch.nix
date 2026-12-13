@@ -65,6 +65,20 @@
           key = " ";
           keyColor = "blue";
         }
+        {
+          type = "colors";
+          key = "󰘍";
+          symbol = "block";
+          paddingLeft = 0;
+          block = {
+            width = 3;
+            range = [
+              0
+              15
+            ];
+          };
+          brightness = "default";
+        }
       ];
     };
   };
