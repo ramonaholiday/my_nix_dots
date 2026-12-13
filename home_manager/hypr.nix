@@ -11,6 +11,7 @@ let
 		local terminal    = "kitty"
 		local fileManager = "luciole"
 		local menu = "anyrun"
+		local browser = "librewolf"
 		
 		hl.env("XCURSOR_SIZE", "24")
 		hl.env("HYPRCURSOR_SIZE", "24")
@@ -148,6 +149,7 @@ let
 		hl.bind(mainMod .. " + L", hl.dsp.exec_cmd(fileManager))
 		hl.bind(mainMod .. " + F", hl.dsp.window.float({ action = "toggle" }))
 		hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
+		hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
 		
 		-- Move focus
 		hl.bind(mainMod .. " + left",  hl.dsp.focus({ direction = "left" }))
