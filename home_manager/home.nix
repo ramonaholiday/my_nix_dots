@@ -28,4 +28,5 @@
   	./micro.nix
   ];
   services.hyprpolkitagent.enable = true;
+  home.keyboard = null;
 }
