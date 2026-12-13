@@ -67,7 +67,7 @@
         }
         {
           type = "colors";
-          key = "󰘍";
+          keyIcon = "󰘍";
           symbol = "block";
           paddingLeft = 0;
           block = {
