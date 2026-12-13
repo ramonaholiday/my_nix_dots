@@ -31,6 +31,7 @@ def "main" [
       $rebuild_nix = true
   }
   if $rebuild_nix {
+	nix-collect-garbage
     nix flake update nixpkgs home-manager
     sudo nixos-rebuild switch --flake .
   }
