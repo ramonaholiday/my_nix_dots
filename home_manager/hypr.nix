@@ -12,6 +12,7 @@ let
 		local fileManager = "luciole"
 		local menu = "anyrun"
 		local browser = "librewolf"
+		local screenshotter = "hyprshot --most region --clipboard-only"
 		
 		hl.env("XCURSOR_SIZE", "24")
 		hl.env("HYPRCURSOR_SIZE", "24")
@@ -148,6 +149,7 @@ let
 		hl.bind(mainMod .. " + F", hl.dsp.window.float({ action = "toggle" }))
 		hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
 		hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
+		hl.bind(mainMod .. " + ALT + P", hl.dsp.exec_cmd(screenshotter))
 		
 		-- Move focus
 		hl.bind(mainMod .. " + left",  hl.dsp.focus({ direction = "left" }))
