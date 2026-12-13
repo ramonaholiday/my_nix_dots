@@ -55,6 +55,8 @@
     security.pam.services.swaylock = {};
     # programs.waybar.enable = true;
 
+  services.xserver.enable = true;
+
   services.xserver.xkb = {
     layout = "us, ro";
     variant = "";
