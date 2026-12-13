@@ -56,8 +56,9 @@
     # programs.waybar.enable = true;
 
   services.xserver.xkb = {
-    layout = "us";
+    layout = "us, ro";
     variant = "";
+    options = "grp:alt_shift_toggle";
   };
 
   services.printing.enable = true;
