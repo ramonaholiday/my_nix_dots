@@ -7,6 +7,18 @@
     enable = true;
     settings = {
       modules = [
+      	{
+      	  type = "title";
+      	  color = {
+      	  	"user" = "";
+      	  	"at" = "";
+      	  	"host" = "";
+      	  };
+      	}
+      	{
+      	  type = "separator";
+      	  string = "-";
+      	}
         {
           type = "cpu";
           key = " ";
@@ -33,7 +45,10 @@
           key = " ";
           keyColor = "green";
         }
-        "break"
+        {
+          type = "separator";
+          string = "-";
+        }
         {
           type = "os";
           key = " ";
@@ -59,11 +74,14 @@
           key = "wm";
           keyColor = "yellow";
         }
-        "break"
         {
           type = "uptime";
           key = " ";
           keyColor = "blue";
+        }
+        {
+          type = "separator";
+          string = "-";
         }
         {
           type = "colors";
