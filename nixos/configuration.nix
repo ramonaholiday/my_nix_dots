@@ -122,6 +122,7 @@
     durdraw
     extremetuxracer
     fastfetch
+    figlet
     gcc
     git
     github-cli
@@ -158,6 +159,7 @@
     supertuxkart
     swayidle
     swaylock
+    toilet
     tree
     tty-clock
     vesktop
