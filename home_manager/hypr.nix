@@ -117,7 +117,7 @@ let
 		
 		hl.config({
 		    input = {
-		        kb_layout  = "us, ro",
+		        kb_layout  = "us, ro(std)",
 		        kb_options = "grp:alt_shift_toggle",
 		        
 		        follow_mouse = 1,
