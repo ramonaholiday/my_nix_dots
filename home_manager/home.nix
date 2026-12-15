@@ -18,8 +18,7 @@
   	};
   initExtra = ''
   	export PS1=' \w $ '
-  	figlet NixOS
-  	pfetch
+  	toilet --gay NixOS
   '';
   };
   imports = [
