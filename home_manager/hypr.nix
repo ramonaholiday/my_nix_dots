@@ -19,14 +19,14 @@ let
 		
 		hl.config({
 		    general = {
-		        gaps_in  = 8,
-		        gaps_out = 16,
+		        gaps_in  = 5,
+		        gaps_out = 10,
 		
-		        border_size = 4,
+		        border_size = 3,
 		
 		        col = {
-		            active_border   = { colors = {"rgba(414172ff)"}, angle = 0 },
-		            inactive_border   = { colors = {"rgba(00000000)"}, angle = 0 },
+		            active_border   = { colors = {"rgba(49a0c0ff)", "rgba(be8690ff)", "rgba(c5c5c5ff)", "rgba(be8690ff)", "rgba(49a0c0ff)"}, angle = 90 },
+		            inactive_border   = { colors = {"rgba(a42605ff)", "rgba(c37745ff)", "rgba(c5c5c5ff)", "rgba(a24e7eff)", "rgba(7e064eff)"}, angle = 90 },
 		        },
 		
 		        resize_on_border = true,
@@ -36,7 +36,7 @@ let
 		    },
 		
 		    decoration = {
-		        rounding       = 0,
+		        rounding       = 5,
 		        rounding_power = 5,
 		        active_opacity   = 1,
 		        inactive_opacity = 1,
