@@ -126,7 +126,6 @@
     gcc
     git
     github-cli
-    gparted
     htop
     hyfetch
     hypridle
