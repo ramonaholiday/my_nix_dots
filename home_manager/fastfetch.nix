@@ -86,13 +86,13 @@
         {
           type = "colors";
           keyIcon = "󰘍";
-          symbol = "block";
+          symbol = "●";
           paddingLeft = 0;
           block = {
             width = 3;
             range = [
               0
-              15
+              7
             ];
           };
           brightness = "default";
