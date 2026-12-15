@@ -19,10 +19,10 @@ let
 		
 		hl.config({
 		    general = {
-		        gaps_in  = 5,
-		        gaps_out = 5,
+		        gaps_in  = 8,
+		        gaps_out = 16,
 		
-		        border_size = 5,
+		        border_size = 4,
 		
 		        col = {
 		            active_border   = { colors = {"rgba(3e3e5eff)", "rgba(6e6e8eff)"}, angle = 60 },
@@ -36,7 +36,7 @@ let
 		    },
 		
 		    decoration = {
-		        rounding       = 5,
+		        rounding       = 0,
 		        rounding_power = 5,
 		        active_opacity   = 1,
 		        inactive_opacity = 1,
