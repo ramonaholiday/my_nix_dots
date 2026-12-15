@@ -19,6 +19,7 @@
   initExtra = ''
   	export PS1=' \w $ '
   	figlet NixOS
+  	pfetch
   '';
   };
   imports = [
