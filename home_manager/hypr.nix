@@ -1,4 +1,4 @@
-{ pkgs, lib, inputs, hy3, ... }:
+{ pkgs, lib, inputs, ... }:
 let
 	hyprlandLua = pkgs.writeText "hyprland.lua" ''
 		hl.monitor({
@@ -8,17 +8,11 @@ let
 		    scale    = "1.0",
 		})
 		
-		local terminal = "kitty"
+		local terminal    = "kitty"
 		local fileManager = "luciole"
 		local menu = "anyrun"
 		local browser = "librewolf"
 		local screenshotter = "hyprshot --mode region --clipboard-only"
-		local mainMod = "SUPER"
-		local suppressMaximizeRule = hl.window_rule({
-		    name  = "suppress-maximize-events",
-		    match = { class = ".*" },
-		local closeWindowBind = hl.bind(mainMod .. " + Q", hl.dsp.window.close())
-		local dcclient = "vesktop"
 		
 		hl.env("XCURSOR_SIZE", "24")
 		hl.env("HYPRCURSOR_SIZE", "24")
@@ -145,16 +139,18 @@ let
 		    sensitivity = -1,
 		})
 		
+		local mainMod = "SUPER"
 		
+		hl.bind(mainMod .. " + T", hl.dsp.exec_cmd(terminal))
+		local closeWindowBind = hl.bind(mainMod .. " + Q", hl.dsp.window.close())
 		
 		-- Execute stuff
-		hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
-		hl.bind(mainMod .. " + D", hl.dsp.exec_cmd(dcclient))
-		hl.bind(mainMod .. " + F", hl.dsp.window.float({ action = "toggle" }))
 		hl.bind(mainMod .. " + L", hl.dsp.exec_cmd(fileManager))
+		hl.bind(mainMod .. " + F", hl.dsp.window.float({ action = "toggle" }))
 		hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
-		hl.bind(mainMod .. " + T", hl.dsp.exec_cmd(terminal))
+		hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
 		hl.bind(mainMod .. " + ALT + P", hl.dsp.exec_cmd(screenshotter))
+		hl.bind(mainMod .. " + D", hl.dsp.exec_cmd("vesktop"))
 		
 		-- Move focus
 		hl.bind(mainMod .. " + left",  hl.dsp.focus({ direction = "left" }))
@@ -186,6 +182,9 @@ let
 		hl.bind("XF86MonBrightnessUp",  hl.dsp.exec_cmd("brightnessctl -e4 -n2 set 5%+"),                  { locked = true, repeating = true })
 		hl.bind("XF86MonBrightnessDown",hl.dsp.exec_cmd("brightnessctl -e4 -n2 set 5%-"),                  { locked = true, repeating = true })
 		
+		local suppressMaximizeRule = hl.window_rule({
+		    name  = "suppress-maximize-events",
+		    match = { class = ".*" },
 		
 		    suppress_event = "maximize",
 		})
