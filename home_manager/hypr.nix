@@ -25,8 +25,8 @@ let
 		        border_size = 4,
 		
 		        col = {
-		            active_border   = { colors = {"rgba(7f007fff)"}, angle = 0 },
-		            inactive_border   = { colors = {"rgba(1f1f1fff)"}, angle = 0 },
+		            active_border   = { colors = {"rgba(414172ff)"}, angle = 0 },
+		            inactive_border   = { colors = {"rgba(00000000)"}, angle = 0 },
 		        },
 		
 		        resize_on_border = true,
