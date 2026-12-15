@@ -23,7 +23,6 @@
   };
   imports = [
   	./anyrun.nix
-  	./alacritty.nix
   	./fastfetch.nix
   	./hypr.nix
   	./kitty.nix
