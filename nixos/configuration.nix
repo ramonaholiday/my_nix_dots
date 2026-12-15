@@ -112,6 +112,7 @@
 
   environment.systemPackages = with pkgs; [
     adwsteamgtk
+    alacritty
     anyrun
     ardour
     brightnessctl
