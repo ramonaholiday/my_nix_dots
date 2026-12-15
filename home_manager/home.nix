@@ -24,6 +24,7 @@
   	./anyrun.nix
   	./fastfetch.nix
   	./hypr.nix
+  	./i3.nix
   	./kitty.nix
   	./micro.nix
   ];
