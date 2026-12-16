@@ -27,6 +27,7 @@
   	./hypr.nix
   	./kitty.nix
   	./micro.nix
+	./vim.nix
   ];
   services.hyprpolkitagent.enable = true;
 }

@@ -41,8 +41,19 @@
   
   services.desktopManager.plasma6.enable = true;
   environment.plasma6.excludePackages = with pkgs; [
+      kdePackages.discover
       kdePackages.dolphin
+      kdePackages.kate
+      kdePackages.kmail
+      kdePackages.konsole
+      kdePackages.kontact
+      kdePackages.ktnef
+      kdePackages.kwallet
+      kdePackages.kwalletmanager
+      kdePackages.merkuro
       kdePackages.plasma-systemmonitor
+      kdePackages.spectacle
+      kdePackages.systemsettings
   ];
   services.displayManager.defaultSession = "hyprland";
 
@@ -96,12 +107,12 @@
   programs.obs-studio = {
     enable = true;
     plugins = with pkgs.obs-studio-plugins; [
-        wlrobs
         obs-backgroundremoval
+        obs-gstreamer
         obs-pipewire-audio-capture
         obs-vaapi
-        obs-gstreamer
         obs-vkcapture
+        wlrobs
     ];
   };
   programs.obs-studio.enableVirtualCamera = true;
@@ -152,11 +163,6 @@
     hyprshutdown
     hyprsunset
     inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
-    kdePackages.ark
-    kdePackages.elisa
-    kdePackages.gwenview
-    kdePackages.okular
-    kdePackages.qrca
     kdePackages.kamoso
     kdePackages.kdenlive
     kdePackages.kmines
@@ -182,6 +188,7 @@
     tty-clock
     vesktop
     vim
+    vimPlugins.auto-pairs
     vlc
     vmpk
     wget
