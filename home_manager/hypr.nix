@@ -16,6 +16,7 @@ let
 		
 		hl.env("XCURSOR_SIZE", "24")
 		hl.env("HYPRCURSOR_SIZE", "24")
+		hl.env("HYPRCURSOR_THEME", "catppuccin-latte-mauve-cursors")
 		
 		hl.config({
 		    general = {
