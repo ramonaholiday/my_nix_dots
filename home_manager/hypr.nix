@@ -39,7 +39,7 @@ let
 		        rounding       = 0,
 		        rounding_power = 5,
 		        active_opacity   = 1,
-		        inactive_opacity = 0.95,
+		        inactive_opacity = 1,
 		        shadow = {
 		            enabled      = true,
 		            range        = 4,
