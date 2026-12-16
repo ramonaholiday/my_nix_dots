@@ -39,7 +39,7 @@
   wayland.enable = true;
   };
   
-  services.desktopManager.plasma6.enable = true;
+  #services.desktopManager.plasma6.enable = true;
   services.displayManager.defaultSession = "hyprland";
 
     programs.hyprland = {
@@ -148,6 +148,11 @@
     hyprshutdown
     hyprsunset
     inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
+    kdePackages.ark
+    kdePackages.elisa
+    kdePackages.gwenview
+    kdePackages.okular
+    kdePackages.qrca
     kdePackages.kamoso
     kdePackages.kdenlive
     kdePackages.kmines

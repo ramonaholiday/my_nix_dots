@@ -11,14 +11,14 @@
   	enable = true;
   	shellAliases = {
   		btw = "clear && hyfetch";
-  		edit-config = "cd ~/my_nix_dots && micro nixos/configuration.nix";
-  		edit-flake = "cd ~/my_nix_dots && micro flake.nix";
-  		edit-home = "cd ~/my_nix_dots && micro home_manager/home.nix";
-  		edit-hypr = "cd ~/my_nix_dots && micro home_manager/hypr.nix";
+  		edit-config = "cd ~/my_nix_dots && vim nixos/configuration.nix";
+  		edit-flake = "cd ~/my_nix_dots && vim flake.nix";
+  		edit-home = "cd ~/my_nix_dots && vim home_manager/home.nix";
+  		edit-hypr = "cd ~/my_nix_dots && vim home_manager/hypr.nix";
   	};
   initExtra = ''
   	export PS1=' \w $ '
-  	toilet --gay NixOS
+  	toilet NixOS
   '';
   };
   imports = [
@@ -29,5 +29,4 @@
   	./micro.nix
   ];
   services.hyprpolkitagent.enable = true;
-  home.keyboard = null;
 }
