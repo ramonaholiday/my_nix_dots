@@ -8,23 +8,19 @@
     ];
 
   boot.loader.systemd-boot.enable = true;
-
   boot.loader.efi.canTouchEfiVariables = true;
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
+
   networking.hostName = "nixos";
-
   # networking.proxy.default = "http://user:password@proxy:port/";
-
   # networking.proxy.noProxy = "127.0.0.1,localhost,internal.domain";
 
   networking.networkmanager.enable = true;
 
   time.timeZone = "Europe/Bucharest";
-
   i18n.defaultLocale = "en_US.UTF-8";
-
   i18n.extraLocaleSettings = {
     LC_ADDRESS = "ro_RO.UTF-8";
     LC_IDENTIFICATION = "ro_RO.UTF-8";
@@ -44,19 +40,33 @@
   };
   
   services.desktopManager.plasma6.enable = true;
-
   services.displayManager.defaultSession = "hyprland";
 
     programs.hyprland = {
       enable = true;
-      withUWSM = true;
       xwayland.enable = true;
     };
     security.pam.services.swaylock = {};
     # programs.waybar.enable = true;
 
-  services.xserver.enable = true;
+    xdg.portal = {
+    	enable = true;
+    	extraPortals = with pkgs; [
+    		xdg-desktop-portal-hyprland
+    	];
+    };
 
+    services.cachix-agent.enable = true;
+    nix.settings = {
+    	substituters = [
+    		"https://noctalia.cachix.org"
+    	];
+    	trusted-public-keys = [
+    		"noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="
+    	];
+    };
+
+  services.xserver.enable = true;
   services.xserver.xkb = {
     layout = "us,ro(std)";
     variant = "";
@@ -64,7 +74,6 @@
   };
 
   services.printing.enable = true;
-
   services.blueman.enable = true;
   hardware.bluetooth = {
     enable = true;
@@ -81,14 +90,14 @@
   };
 
   programs.obs-studio = {
-      enable = true;
+    enable = true;
     plugins = with pkgs.obs-studio-plugins; [
-      wlrobs
-      obs-backgroundremoval
-      obs-pipewire-audio-capture
-      obs-vaapi
-      obs-gstreamer
-      obs-vkcapture
+        wlrobs
+        obs-backgroundremoval
+        obs-pipewire-audio-capture
+        obs-vaapi
+        obs-gstreamer
+        obs-vkcapture
     ];
   };
   programs.obs-studio.enableVirtualCamera = true;
@@ -119,6 +128,7 @@
     cbonsai
     cmatrix
     cowsay
+    devenv
     durdraw
     extremetuxracer
     fastfetch
@@ -169,7 +179,6 @@
     wine
     wl-clipboard
     wofi
-    xdg-desktop-portal-hyprland
     xwayland-satellite
     (pkgs.catppuccin-sddm.override {
           flavor = "mocha";
@@ -182,7 +191,6 @@
     ];
 
   programs.nix-ld.enable = true;
-
   programs.nix-ld.libraries = with pkgs; [
     jq
     python3

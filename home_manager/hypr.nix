@@ -22,7 +22,7 @@ let
 		        gaps_in  = 5,
 		        gaps_out = 10,
 		
-		        border_size = 3,
+		        border_size = 0,
 		
 		        col = {
 		            active_border   = { colors = {"rgba(49a0c0ff)", "rgba(be8690ff)", "rgba(c5c5c5ff)", "rgba(be8690ff)", "rgba(49a0c0ff)"}, angle = 90 },
@@ -36,7 +36,7 @@ let
 		    },
 		
 		    decoration = {
-		        rounding       = 5,
+		        rounding       = 0,
 		        rounding_power = 5,
 		        active_opacity   = 1,
 		        inactive_opacity = 1,
