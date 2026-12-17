@@ -29,6 +29,7 @@
 			color13 = "#bb9af7";
 			color14 = "#7dcfff";
 			color15 = "#c0caf5";
+			shell = "zsh";
 		};
 	};
 }

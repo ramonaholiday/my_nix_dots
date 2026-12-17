@@ -1,0 +1,53 @@
+{ inputs, pkgs, ... }:
+
+{
+
+  programs.git = {
+      enable = true;
+      settings.user.name = "Ramona";
+      settings.user.email = "ramona@git.com";
+  };
+  
+  programs.bash = {
+  	enable = true;
+  	shellAliases = {
+  		btw = "clear && hyfetch";
+  		edit-config = "cd ~/my_nix_dots && micro nixos/configuration.nix";
+  		edit-flake = "cd ~/my_nix_dots && micro flake.nix";
+  		edit-home = "cd ~/my_nix_dots && micro home-manager/home.nix";
+  		edit-hypr = "cd ~/my_nix_dots && micro home-manager/hypr.nix";
+  	};
+  initExtra = ''
+  	export PS1=' \w $ '
+  	toilet NixOS
+  '';
+  };
+  
+  programs.zsh = {
+  	enable = true;
+  	shellAliases = {
+  		btw = "clear && hyfetch";
+  		edit-config = "cd ~/my_nix_dots && micro nixos/configuration.nix";
+  		edit-flake = "cd ~/my_nix_dots && micro flake.nix";
+  		edit-home = "cd ~/my_nix_dots && micro home-manager/home.nix";
+  		edit-hypr = "cd ~/my_nix_dots && micro home-manager/hypr.nix";
+  	};
+  initContent = ''
+  	export PS1=' Ramona in \w $ '
+  	cowsay -f tux Welcome!
+  	figlet -m smushmode NixOS
+  '';
+  };
+  
+  imports = [
+  	./anyrun.nix
+  	./fastfetch.nix
+  	./hypr.nix
+  	./kitty.nix
+  	./micro.nix
+	./vim.nix
+  ];
+  
+  services.hyprpolkitagent.enable = true;
+
+}

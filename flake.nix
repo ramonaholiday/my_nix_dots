@@ -40,7 +40,7 @@
             home-manager.useUserPackages = true;
             home-manager.users.asusx515ea.home.stateVersion = "26.05";
             home-manager.users.asusx515ea.imports = [
-              ./home_manager/home.nix
+              ./home-manager/home.nix
               inputs.noctalia.homeModules.default
             ];
             home-manager.users.asusx515ea = {
@@ -65,7 +65,9 @@
           (
           	{pkgs, ...}:
           	{
-          		environment.systemPackages = [ fjordlauncher.packages.${pkgs.system}.fjordlauncher ];
+          		environment.systemPackages = [
+          			fjordlauncher.packages.${pkgs.system}.fjordlauncher
+          		];
           	}
           )
          ];

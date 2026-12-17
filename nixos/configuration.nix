@@ -119,14 +119,19 @@
 	        obs-vkcapture
 	        wlrobs
 	    ];
-	  };
+          };
 
   users.users."asusx515ea" = {
     isNormalUser = true;
     description = "Asus X515EA";
-    extraGroups = [ "networkmanager" "wheel" ];
-    packages = with pkgs; [
+    extraGroups = [
+      "networkmanager"
+      "wheel"
     ];
+    shell = pkgs.zsh;
+  };
+  programs.zsh = {
+    enable = true;
   };
 
   nixpkgs.config.allowUnfree = true;
@@ -224,3 +229,4 @@
   system.stateVersion = "26.05";
 
 }
+
