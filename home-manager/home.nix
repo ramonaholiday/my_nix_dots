@@ -33,7 +33,7 @@
   		edit-hypr = "cd ~/my_nix_dots && micro home-manager/hypr.nix";
   	};
   initContent = ''
-  	PROMPT=' Ramona in %~ $ '
+  	PROMPT=' %~ $ '
   	figlet -m smushmode NixOS
   '';
   };

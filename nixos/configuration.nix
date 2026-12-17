@@ -85,28 +85,28 @@
     };
 
     services.xserver.enable = true;
-    services.xserver.windowManager.i3.enable = true;
-   services.xserver.xkb = {
-     layout = "us,ro(std)";
-     variant = "";
-     options = "grp:alt_shift_toggle";
-   };
+    #services.xserver.windowManager.i3.enable = true;
+    services.xserver.xkb = {
+      layout = "us,ro(std)";
+      variant = "";
+      options = "grp:alt_shift_toggle";
+    };
 
-  services.printing.enable = true;
-  services.blueman.enable = true;
-  hardware.bluetooth = {
-    enable = true;
-    powerOnBoot = false;
-  };
+    services.printing.enable = true;
+    services.blueman.enable = true;
+    hardware.bluetooth = {
+      enable = true;
+      powerOnBoot = false;
+    };
 
-  services.pulseaudio.enable = false;
-  security.rtkit.enable = true;
-  services.pipewire = {
-    enable = true;
-    alsa.enable = true;
-    alsa.support32Bit = true;
-    pulse.enable = true;
-  };
+    services.pulseaudio.enable = false;
+    security.rtkit.enable = true;
+    services.pipewire = {
+      enable = true;
+      alsa.enable = true;
+      alsa.support32Bit = true;
+      pulse.enable = true;
+    };
 
   	programs.obs-studio.enableVirtualCamera = true;
 	programs.obs-studio = {
@@ -121,29 +121,30 @@
 	    ];
           };
 
-  users.users."asusx515ea" = {
-    isNormalUser = true;
-    description = "Asus X515EA";
-    extraGroups = [
-      "networkmanager"
-      "wheel"
-    ];
-    shell = pkgs.zsh;
-  };
-  programs.zsh = {
-    enable = true;
-  };
+    users.users."asusx515ea" = {
+      isNormalUser = true;
+      description = "Asus X515EA";
+      extraGroups = [
+        "networkmanager"
+        "wheel"
+        "kvm"
+      ];
+      shell = pkgs.zsh;
+    };
+    programs.zsh = {
+      enable = true;
+    };
 
-  nixpkgs.config.allowUnfree = true;
+    nixpkgs.config.allowUnfree = true;
 
-  programs.steam = {
-    enable = true;
-    remotePlay.openFirewall = true;
-    dedicatedServer.openFirewall = true;
-    localNetworkGameTransfers.openFirewall = true;
-  };
+    programs.steam = {
+      enable = true;
+      remotePlay.openFirewall = true;
+      dedicatedServer.openFirewall = true;
+      localNetworkGameTransfers.openFirewall = true;
+    };
 
-  environment.systemPackages = with pkgs; [
+    environment.systemPackages = with pkgs; [
     adwsteamgtk
     anyrun
     ardour
