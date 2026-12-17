@@ -19,7 +19,7 @@
   	};
   initExtra = ''
   	export PS1=' \w $ '
-  	toilet NixOS
+  	figlet -m smushmode bash
   '';
   };
   
@@ -34,7 +34,7 @@
   	};
   initContent = ''
   	PROMPT=' %~ $ '
-  	figlet -m smushmode NixOS
+  	figlet -m smushmode zsh
   '';
   };
   

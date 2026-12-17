@@ -3,6 +3,7 @@
 	programs.anyrun = {
 		enable = true;
 		config = {
+			closeOnClick = true;
 			plugins = [
 				"${pkgs.anyrun}/lib/libapplications.so"
 				"${pkgs.anyrun}/lib/libwebsearch.so"
