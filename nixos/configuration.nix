@@ -10,7 +10,10 @@
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
 
-  nix.settings.experimental-features = [ "nix-command" "flakes" ];
+  nix.settings.experimental-features = [
+    "nix-command"
+    "flakes"
+  ];
 
 
   networking.hostName = "nixos";
@@ -75,18 +78,19 @@
     nix.settings = {
     	substituters = [
     		"https://noctalia.cachix.org"
-    	];
+              ];
     	trusted-public-keys = [
     		"noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="
     	];
     };
 
-  services.xserver.enable = true;
-  services.xserver.xkb = {
-    layout = "us,ro(std)";
-    variant = "";
-    options = "grp:alt_shift_toggle";
-  };
+    services.xserver.enable = true;
+    services.xserver.windowManager.i3.enable = true;
+   services.xserver.xkb = {
+     layout = "us,ro(std)";
+     variant = "";
+     options = "grp:alt_shift_toggle";
+   };
 
   services.printing.enable = true;
   services.blueman.enable = true;
@@ -104,18 +108,18 @@
     pulse.enable = true;
   };
 
-  programs.obs-studio = {
-    enable = true;
-    plugins = with pkgs.obs-studio-plugins; [
-        obs-backgroundremoval
-        obs-gstreamer
-        obs-pipewire-audio-capture
-        obs-vaapi
-        obs-vkcapture
-        wlrobs
-    ];
-  };
-  programs.obs-studio.enableVirtualCamera = true;
+  	programs.obs-studio.enableVirtualCamera = true;
+	programs.obs-studio = {
+	    enable = true;
+	    plugins = with pkgs.obs-studio-plugins; [
+	        obs-backgroundremoval
+	        obs-gstreamer
+	        obs-pipewire-audio-capture
+	        obs-vaapi
+	        obs-vkcapture
+	        wlrobs
+	    ];
+	  };
 
   users.users."asusx515ea" = {
     isNormalUser = true;
@@ -145,6 +149,7 @@
     cmatrix
     cowsay
     devenv
+    dunst
     durdraw
     extremetuxracer
     fastfetch
