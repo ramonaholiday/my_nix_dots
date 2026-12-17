@@ -44,6 +44,7 @@
   	./hypr.nix
   	./kitty.nix
   	./micro.nix
+  	./themes.nix
 	./vim.nix
   ];
   

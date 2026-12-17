@@ -3,6 +3,7 @@
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
+    catppuccin.url = "github:catppuccin/nix";
     
     home-manager = {
       url = "github:nix-community/home-manager";
@@ -11,12 +12,12 @@
     
     fjordlauncher = {
           url = "github:hero-persson/FjordLauncherUnlocked";
-        };
+    };
 
-        noctalia = {
-          url = "github:noctalia-dev/noctalia";
-          inputs.nixpkgs.follows = "nixpkgs";
-        };
+    noctalia = {
+      url = "github:noctalia-dev/noctalia";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     
   };
 
@@ -26,6 +27,7 @@
     home-manager,
     fjordlauncher,
     noctalia,
+    catppuccin,
     ...
   } @ inputs: let
     inherit (self) outputs;
@@ -41,7 +43,9 @@
             home-manager.users.asusx515ea.home.stateVersion = "26.05";
             home-manager.users.asusx515ea.imports = [
               ./home-manager/home.nix
+              ./home-manager/themes.nix
               inputs.noctalia.homeModules.default
+              inputs.catppuccin.homeModules.default
             ];
             home-manager.users.asusx515ea = {
             	    programs.noctalia = {

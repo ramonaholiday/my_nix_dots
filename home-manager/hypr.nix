@@ -15,8 +15,8 @@ let
 		local screenshotter = "hyprshot --mode region"
 		
 		hl.env("XCURSOR_SIZE", "24")
-                hl.env("HYPRCURSOR_SIZE", "24")
-                -- hl.env("HYPRCURSOR_THEME", "catppuccin-mocha-mauve-cursors")
+        hl.env("HYPRCURSOR_SIZE", "24")
+        hl.env("HYPRCURSOR_THEME", "catppuccin-mocha-dark-cursors")
 
 		hl.config({
 		    general = {
