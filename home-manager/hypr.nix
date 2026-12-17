@@ -12,7 +12,7 @@ let
 		local fileManager = "luciole"
 		local menu = "anyrun"
 		local browser = "librewolf"
-		local screenshotter = "hyprshot --mode region --clipboard-only"
+		local screenshotter = "hyprshot --mode region"
 		
 		hl.env("XCURSOR_SIZE", "24")
                 hl.env("HYPRCURSOR_SIZE", "24")
