@@ -20,29 +20,15 @@
       	  string = "-";
       	}
         {
-          type = "cpu";
-          key = " ";
-          showPeCoreCount = true;
-          keyColor = "green";
-        }
-        {
-          type = "gpu";
-          key = " ";
-          keyColor = "green";
-        }
-        {
           type = "memory";
-          key = " ";
-          keyColor = "green";
-        }
-        {
-          type = "display";
-          key = "󰍹 ";
+          key = "Memory";
+          keyIcon = "";
           keyColor = "green";
         }
         {
           type = "disk";
-          key = " ";
+          key = "Disk";
+          keyIcon = " ";
           keyColor = "green";
         }
         {
@@ -51,32 +37,28 @@
         }
         {
           type = "os";
-          key = " ";
+          key = "OS";
           keyColor = "yellow";
         }
         {
           type = "packages";
-          key = " ";
+          key = "Pkgs";
           keyColor = "yellow";
         }
         {
           type = "shell";
-          key = " ";
-          keyColor = "yellow";
-        }
-        {
-          type = "terminal";
-          key = " ";
+          key = "SH";
           keyColor = "yellow";
         }
         {
           type = "wm";
-          key = "wm";
+          key = "WM";
           keyColor = "yellow";
         }
         {
           type = "uptime";
-          key = " ";
+          key = "Uptime";
+          keyIcon = "";
           keyColor = "blue";
         }
         {
@@ -86,7 +68,7 @@
         {
           type = "colors";
           keyIcon = "󰘍";
-          symbol = "●";
+          symbol = "block";
           paddingLeft = 0;
           block = {
             width = 3;

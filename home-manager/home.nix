@@ -33,8 +33,7 @@
   		edit-hypr = "cd ~/my_nix_dots && micro home-manager/hypr.nix";
   	};
   initContent = ''
-  	export PS1=' Ramona in \w $ '
-  	cowsay -f tux Welcome!
+  	PROMPT=' Ramona in %d $ '
   	figlet -m smushmode NixOS
   '';
   };
