@@ -140,6 +140,7 @@
     ardour
     brightnessctl
     cava
+    catppuccin-cursors
     cbonsai
     cmatrix
     cowsay

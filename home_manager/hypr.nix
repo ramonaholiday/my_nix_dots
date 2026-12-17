@@ -15,9 +15,9 @@ let
 		local screenshotter = "hyprshot --mode region --clipboard-only"
 		
 		hl.env("XCURSOR_SIZE", "24")
-		hl.env("HYPRCURSOR_SIZE", "24")
-		hl.env("HYPRCURSOR_THEME", "catppuccin-latte-mauve-cursors")
-		
+                hl.env("HYPRCURSOR_SIZE", "24")
+                hl.env("HYPRCURSOR_THEME", "catppuccin-mocha-mauve-cursors")
+
 		hl.config({
 		    general = {
 		        gaps_in  = 5,
