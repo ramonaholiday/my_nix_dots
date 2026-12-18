@@ -31,6 +31,7 @@
   		edit-flake = "cd ~/my_nix_dots && micro flake.nix";
   		edit-home = "cd ~/my_nix_dots && micro home-manager/home.nix";
   		edit-hypr = "cd ~/my_nix_dots && micro home-manager/hypr.nix";
+  		cd = "z";
   	};
   initContent = ''
   	PROMPT=' %~ $ '

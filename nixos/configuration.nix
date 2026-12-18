@@ -144,6 +144,7 @@
       ohMyZsh = {
       	enable = true;
       	plugins = [''
+      		z
       		zsh-autosuggestions
       	''];      	
       };
