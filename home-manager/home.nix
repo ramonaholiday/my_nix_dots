@@ -50,4 +50,8 @@
   
   services.hyprpolkitagent.enable = true;
 
+  home.pointerCursor = {
+  	enable = true;
+  };
+
 }

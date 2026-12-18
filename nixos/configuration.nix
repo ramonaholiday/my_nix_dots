@@ -151,7 +151,7 @@
       dedicatedServer.openFirewall = true;
       localNetworkGameTransfers.openFirewall = true;
     };
-
+    
     environment.systemPackages = with pkgs; [
 	    adwsteamgtk
    		anyrun
@@ -220,9 +220,24 @@
         })
    ];
 
-  fonts.packages = with pkgs; [
-    nerd-fonts.iosevka
+  fonts = {
+  	packages = with pkgs; [
+    	nerd-fonts.iosevka
     ];
+    fontconfig = {
+    	defaultFonts = {
+    		serif = [
+    			"Iosevka Nerd Font"
+    		];
+    		sansSerif = [
+    			"Iosevka Nerd Font"
+    		];
+    		monospace = [
+    			"Iosevka Nerd Font Mono"
+    		];
+    	};
+    };
+  };
 
   programs.nix-ld.enable = true;
   programs.nix-ld.libraries = with pkgs; [
