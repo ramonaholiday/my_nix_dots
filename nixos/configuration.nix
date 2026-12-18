@@ -141,6 +141,12 @@
     };
     programs.zsh = {
       enable = true;
+      oh-my-zsh = {
+      	enable = true;
+      	plugins = [''
+      		zsh-autosuggestions
+      	''];      	
+      };
     };
 
     nixpkgs.config.allowUnfree = true;
