@@ -26,8 +26,8 @@ let
 		        border_size = 0,
 		
 		        col = {
-		            active_border   = { colors = {"rgba(49a0c0ff)", "rgba(be8690ff)", "rgba(c5c5c5ff)", "rgba(be8690ff)", "rgba(49a0c0ff)"}, angle = 90 },
-		            inactive_border   = { colors = {"rgba(a42605ff)", "rgba(c37745ff)", "rgba(c5c5c5ff)", "rgba(a24e7eff)", "rgba(7e064eff)"}, angle = 90 },
+		            active_border   = { colors = {"rgba(cba6f7ff)"}, angle = 0 },
+		            inactive_border   = { colors = {"rgba(1e1e2eff)"}, angle = 0 },
 		        },
 		
 		        resize_on_border = true,
@@ -56,7 +56,7 @@ let
 		    },
 		
 		    animations = {
-		        enabled = false,
+		        enabled = true,
 		    },
 		})
 		
