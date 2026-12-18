@@ -42,11 +42,11 @@
   wayland.enable = true;
   };
 
-  qt = {
+  /*qt = {
   	enable = true;
   	style = "breeze";
   	platformTheme = "kde";
-  };
+  };*/
   
   /*services.desktopManager.plasma6.enable = true;
   environment.plasma6.excludePackages = with pkgs; [
@@ -141,7 +141,7 @@
     };
     programs.zsh = {
       enable = true;
-      oh-my-zsh = {
+      ohMyZsh = {
       	enable = true;
       	plugins = [''
       		zsh-autosuggestions
