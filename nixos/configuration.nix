@@ -36,17 +36,20 @@
     LC_TIME = "en_US.UTF-8";
   };
 
-  services.displayManager.sddm = {
-  enable = true;
-  theme = "catppuccin-mocha-mauve";
-  wayland.enable = true;
+  services.displayManager = {
+  	defaultSession = "hyprland";
+  	sddm = {
+  		enable = true;
+  		theme = "catppuccin-mocha-mauve";
+  		wayland.enable = true;
+  	};
   };
 
   /*qt = {
   	enable = true;
   	style = "breeze";
   	platformTheme = "kde";
-  };*/
+  };
   
   services.desktopManager.plasma6.enable = true;
   environment.plasma6.excludePackages = with pkgs; [
@@ -65,8 +68,7 @@
       kdePackages.plasma-systemmonitor
       kdePackages.spectacle
       kdePackages.systemsettings
-  ];
-  services.displayManager.defaultSession = "hyprland";
+  ];*/
 
     programs.hyprland = {
       enable = true;
@@ -181,6 +183,7 @@
 	    fastfetch
 	    figlet
 	    gcc
+	    geode-cli
 	    git
 	    github-cli
 	    htop
