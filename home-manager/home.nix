@@ -20,6 +20,7 @@
   initExtra = ''
   	export PS1=' \w $ '
   	figlet -m smushmode bash
+  	cowsay Welcome to Bash!
   '';
   };
   
@@ -35,7 +36,7 @@
   	};
   initContent = ''
   	PROMPT=' %~ $ '
-  	cowsay -f tux Welcome!
+  	cowsay -f tux Welcome to Zsh!
   '';
   	#figlet -m smushmode zsh
   };
