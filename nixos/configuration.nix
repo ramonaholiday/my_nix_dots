@@ -177,7 +177,6 @@
     	cbonsai
     	cmatrix
     	cowsay
-	    dunst
     	durdraw
 	    extremetuxracer
 	    fastfetch

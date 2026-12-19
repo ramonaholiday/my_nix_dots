@@ -35,6 +35,7 @@
   	};
   initContent = ''
   	PROMPT=' %~ $ '
+  	cowasy -f tux Welcome!
   '';
   	#figlet -m smushmode zsh
   };
