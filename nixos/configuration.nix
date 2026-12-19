@@ -48,7 +48,7 @@
   	platformTheme = "kde";
   };*/
   
-  services.desktopManager.plasma6.enable = true;
+  /*services.desktopManager.plasma6.enable = true;
   environment.plasma6.excludePackages = with pkgs; [
       kdePackages.akonadi
       kdePackages.akregator
@@ -65,7 +65,7 @@
       kdePackages.plasma-systemmonitor
       kdePackages.spectacle
       kdePackages.systemsettings
-  ];
+  ];*/
   services.displayManager.defaultSession = "hyprland";
 
     programs.hyprland = {
