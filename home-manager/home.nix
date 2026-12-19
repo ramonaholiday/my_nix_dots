@@ -35,8 +35,8 @@
   	};
   initContent = ''
   	PROMPT=' %~ $ '
-  	figlet -m smushmode zsh
   '';
+  	#figlet -m smushmode zsh
   };
   
   imports = [
