@@ -222,6 +222,7 @@
 	    toilet
 	    tree
 	    tty-clock
+        unzip
 	    vesktop
 	    vim
 	    vimPlugins.auto-pairs
@@ -260,7 +261,6 @@
   programs.nix-ld.libraries = with pkgs; [
     jq
     python3
-    unzip
     zulu27
    	# Add any missing dynamic libraries for unpackaged programs.
    ];
