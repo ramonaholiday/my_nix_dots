@@ -42,9 +42,10 @@
   };
   
   imports = [
-  	./anyrun.nix
+  	#./anyrun.nix
   	./fastfetch.nix
-  	./hypr.nix
+  	./fuzzel.nix
+  	./hyprland.nix
   	./kitty.nix
   	./micro.nix
   	./themes.nix

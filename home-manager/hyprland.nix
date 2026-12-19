@@ -10,7 +10,7 @@ let
 		
 		local terminal    = "kitty"
 		local fileManager = "luciole"
-		local menu = "anyrun"
+		local menu = "fuzzel"
 		local browser = "librewolf"
 		local screenshotter = "hyprshot --mode region --clipboard-only"
 		

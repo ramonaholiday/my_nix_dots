@@ -169,7 +169,7 @@
     
     environment.systemPackages = with pkgs; [
 	    adwsteamgtk
-   		anyrun
+   		#anyrun
     	ardour
     	brightnessctl
     	cava
@@ -213,8 +213,9 @@
 	    nix-search-tv
 	    papirus-icon-theme
 	    pfetch
-        python3
+	    python3
 	    qbittorrent
+	    ranger
 	    sl
 	    supertux
 	    supertuxkart
