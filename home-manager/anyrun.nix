@@ -12,75 +12,53 @@
 			];
 		};
 		extraCss = ''
+		* {
+		  all: unset;
+		}
+		
 		#window {
-		  background-color: rgba(0, 0, 0, 0);
-		}
-		
-		box#main {
-		  border-radius: 20px;
-		  background-color: rgba(38, 38, 38, 0.8);
-		  border: 2px solid #7e9cd8;
-		}
-		
-		entry#entry {
-		  min-height: 40px;
-		  border-radius: 20px;
 		  background: transparent;
-		  box-shadow: none;
+		}
+		
+		#entry {
+		  font-size: 1.2rem;
+		  caret-color: #89b4fa;
+		  border-radius: 8px 8px 0px 0px;
+		  padding: 8px 16px;
+		  background-color: #181825;
+		}
+		
+		#entry:focus {
 		  border: none;
 		}
 		
+		list {
+		  background-color: #181825;
+		}
+		
 		list#main {
-		  background-color: rgba(0, 0, 0, 0);
+		  border-radius: 0px 0px 8px 8px;
+		  background-color: #181825;
+		}
+		list#main:focus,
+		list#main:selected {
+		  border: none;
+		  background-color: #181825;
 		}
 		
-		#plugin {
-		  background: transparent;
-		  padding-bottom: 5px;
+		/* anyrun's ouput matches entries */
+		list #match {
+		  color: #cdd6f4;
 		}
 		
-		#match {
-		  padding: 2.5px;
+		list #match:selected,
+		list #match:hover {
+		  background-color: #89b4fa;
 		}
 		
-		#match:selected {
-		  background: transparent;
-		  border-right: 4px solid #7e9cd8;
-		  border-left: 4px solid #7e9cd8;
-		  border-radius: 4px;
-		  color: #7e9cd8;
-		}
-		
-		#match:selected label#info {
-		  color: #b0b0b0;
-		  animation: fade 0.1s linear
-		}
-		
-		@keyframes fade {
-		  0% {
-		    color: transparent;
-		  }
-		
-		  100% {
-		    color: #b0b0b0;
-		  }
-		}
-		
-		#match label#info {
-		  color: transparent;
-		}
-		
-		#match:hover {
-		  background: transparent;
-		}
-		
-		label#match-desc {
-		  font-size: 10px;
-		  color: #b0b0b0;
-		}
-		
-		label#plugin {
-		  font-size: 14px;
+		list #match:selected label,
+		list #match:hover label {
+		  color: #181825;
 		}
 		'';
 	};
