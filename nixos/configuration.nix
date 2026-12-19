@@ -129,6 +129,11 @@
 	    ];
           };
 
+	#DO NOT CHANGE THE USERNAME
+	#DO NOT CHANGE THE USERNAME
+	#DO NOT CHANGE THE USERNAME
+	#DO NOT CHANGE THE USERNAME
+	#DO NOT CHANGE THE USERNAME
     users.users."asusx515ea" = {
       isNormalUser = true;
       description = "Asus X515EA";
@@ -139,6 +144,7 @@
       ];
       shell = pkgs.zsh;
     };
+    
     programs.zsh = {
       enable = true;
       ohMyZsh = {
@@ -202,6 +208,7 @@
 	    mako
 	    micro
 	    nix-search-tv
+	    papirus-icon-theme
 	    pfetch
 	    qbittorrent
 	    sl

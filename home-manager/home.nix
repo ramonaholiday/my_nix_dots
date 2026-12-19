@@ -55,4 +55,12 @@
   	enable = true;
   };
 
+  gtk = {
+  	iconTheme = {
+  		package = with pkgs; [
+  			pkgs.papirus-icon-theme
+  		];
+  	};
+  };
+
 }
