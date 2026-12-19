@@ -198,6 +198,7 @@
 	    hyprshutdown
 	    hyprsunset
 	    inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
+        jq
 	    kdePackages.kamoso
 	    kdePackages.kdenlive
 	    kdePackages.kmines
@@ -213,6 +214,7 @@
 	    nix-search-tv
 	    papirus-icon-theme
 	    pfetch
+        python3
 	    qbittorrent
 	    sl
 	    supertux
@@ -259,8 +261,6 @@
 
   programs.nix-ld.enable = true;
   programs.nix-ld.libraries = with pkgs; [
-    jq
-    python3
     zulu27
    	# Add any missing dynamic libraries for unpackaged programs.
    ];
