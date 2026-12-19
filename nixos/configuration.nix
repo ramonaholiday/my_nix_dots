@@ -234,6 +234,7 @@
 	    wine
 	    wl-clipboard
 	    xwayland-satellite
+	    ytui-music
     (pkgs.catppuccin-sddm.override {
           flavor = "mocha";
           accent = "mauve";
