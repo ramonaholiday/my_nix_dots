@@ -35,8 +35,7 @@
   		cd = "z";
   	};
   initContent = ''
-  	PROMPT=" %~
-  	 $ "
+  	PROMPT="firstline"$'\n'"secondline "
   	cowsay -f tux Welcome to Zsh!
   '';
   	#figlet -m smushmode zsh
