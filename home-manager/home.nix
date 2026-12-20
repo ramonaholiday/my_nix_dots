@@ -36,8 +36,10 @@
   	};
   initContent = ''
   	PROMPT=" 󱄅  %~ "$'\n'" > "
+  	eval "$(starship init zsh)"
   	cowsay -f tux Welcome to Zsh!
   '';
+  	#PROMPT=" %~ "$'\n'" > "
   	#figlet -m smushmode zsh
   };
   
