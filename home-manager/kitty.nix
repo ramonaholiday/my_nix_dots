@@ -18,7 +18,7 @@
 			color2 = "#73daca";
 			color3 = "#e0af68";
 			color4 = "#7aa2f7";
-			color5 = "#bb9af7";
+			color5 = "#ca8f9c";
 			color6 = "#7dcfff";
 			color8 = "#414868";
 			color7 = "#c0caf5";
@@ -26,7 +26,7 @@
 			color10 = "#73daca";
 			color11 = "#e0af68";
 			color12 = "#7aa2f7";
-			color13 = "#bb9af7";
+			color13 = "#ca8f9c";
 			color14 = "#7dcfff";
 			color15 = "#c0caf5";
 			shell = "zsh";
