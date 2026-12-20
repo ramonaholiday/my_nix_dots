@@ -217,6 +217,7 @@
 	    qbittorrent
 	    ranger
 	    sl
+	    starship
 	    supertux
 	    supertuxkart
 	    swayidle
