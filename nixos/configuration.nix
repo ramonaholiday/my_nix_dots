@@ -152,9 +152,10 @@
       isNormalUser = true;
       description = "Asus X515EA";
       extraGroups = [
+        "kvm"
+        "lpadmin"
         "networkmanager"
         "wheel"
-        "kvm"
       ];
     };
     
