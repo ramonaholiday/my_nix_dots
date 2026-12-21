@@ -8,7 +8,7 @@ let
 		    scale    = "1.0",
 		})
 		
-		local terminal    = "kitty -e zsh"
+		local terminal    = "kitty"
 		local fileManager = "luciole"
 		local menu = "fuzzel"
 		local browser = "librewolf"
