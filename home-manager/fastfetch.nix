@@ -32,6 +32,11 @@
           keyColor = "green";
         }
         {
+          type = "battery";
+          key = "Battery";
+          keyColor = "green";
+        }
+        {
           type = "separator";
           string = "-";
         }

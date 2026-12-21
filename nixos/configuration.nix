@@ -102,7 +102,19 @@
       options = "grp:alt_shift_toggle";
     };
 
-    services.printing.enable = true;
+	services.ipp-usb = {
+		enable = true;
+	};
+    services.printing = {
+    	enable = true;
+    	drivers = with pkgs; [
+    		cups-browsed
+    		cups-filters
+    		hplip
+    		hp-unified-linux-driver
+    	];
+    };
+    
     services.blueman.enable = true;
     hardware.bluetooth = {
       enable = true;
