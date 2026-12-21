@@ -12,16 +12,11 @@
   	enable = true;
   	shellAliases = {
   		btw = "clear && hyfetch";
-  		edit-config = "cd ~/my_nix_dots && micro nixos/configuration.nix";
-  		edit-flake = "cd ~/my_nix_dots && micro flake.nix";
-  		edit-home = "cd ~/my_nix_dots && micro home-manager/home.nix";
-  		edit-hypr = "cd ~/my_nix_dots && micro home-manager/hypr.nix";
+  		edconfig = "cd ~/my_nix_dots && micro nixos/configuration.nix";
+  		edflake = "cd ~/my_nix_dots && micro flake.nix";
+  		edhome = "cd ~/my_nix_dots && micro home-manager/home.nix";
+  		edhypr = "cd ~/my_nix_dots && micro home-manager/hyprland.nix";
   	};
-  initExtra = ''
-  	export PS1=' \w $ '
-  	figlet -m smushmode bash
-  	cowsay Welcome to Bash!
-  '';
   };
   
   programs.zsh = {
@@ -41,10 +36,10 @@
   	};
   initContent = ''
   	PROMPT=""$'\n'" %~ "$'\n'" > "
+  	figlet -m smushmode zsh
   	cowsay -f tux Welcome to Zsh!
   '';
   	#PROMPT=" 󱄅  %~ "$'\n'" > "
-  	#figlet -m smushmode zsh
   };
   
   imports = [
