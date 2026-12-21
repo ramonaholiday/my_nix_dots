@@ -24,7 +24,7 @@ let
 		        gaps_in  = 0,
 		        gaps_out = 0,
 		
-		        border_size = 3,
+		        border_size = 0,
 		
 		        col = {
 		            active_border   = { colors = {"rgba(cba6f7ff)"}, angle = 0 },
@@ -57,7 +57,7 @@ let
 		    },
 		
 		    animations = {
-		        enabled = true,
+		        enabled = false,
 		    },
 		})
 		
