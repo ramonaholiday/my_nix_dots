@@ -35,11 +35,10 @@
   		cd = "z";
   	};
   initContent = ''
-  	PROMPT=" 󱄅  %~ "$'\n'" > "
-  	eval "$(starship init zsh)"
+  	PROMPT=" %~ "$'\n'" > "
   	cowsay -f tux Welcome to Zsh!
   '';
-  	#PROMPT=" %~ "$'\n'" > "
+  	#PROMPT=" 󱄅  %~ "$'\n'" > "
   	#figlet -m smushmode zsh
   };
   
