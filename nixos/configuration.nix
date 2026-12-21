@@ -114,20 +114,20 @@
     		hp-unified-linux-driver
     	];
     };
-    /*hardware.printers = {
+    hardware.printers = {
       ensurePrinters = [
         {
-          name = "Dell_Laser_107r";
+          name = "HP_Laser_107r";
           location = "Home";
-          deviceUri = "http://192.168.2.155:631/printers/Dell_Laser_107c";
-          model = "drv:///sample.drv/generic.ppd";
+          deviceUri = "usb://HP/Laser%20103%20107%20108?serial=CNB1N1ZC4T";
+          model = "hp-tango.ppd.gz";
           ppdOptions = {
             PageSize = "A4";
           };
         }
       ];
       ensureDefaultPrinter = "Dell_1250c";
-    };*/
+    };
     
     services.blueman.enable = true;
     hardware.bluetooth = {
