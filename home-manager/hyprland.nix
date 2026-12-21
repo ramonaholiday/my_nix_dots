@@ -147,12 +147,12 @@ let
 		local closeWindowBind = hl.bind(mainMod .. " + Q", hl.dsp.window.close())
 		
 		-- Execute stuff
-		hl.bind(mainMod .. " + L", hl.dsp.exec_cmd(fileManager))
+		hl.bind(mainMod .. " + M", hl.dsp.exec_cmd(fileManager))
 		hl.bind(mainMod .. " + F", hl.dsp.window.float({ action = "toggle" }))
 		hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
 		hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
-		hl.bind(mainMod .. " + ALT + P", hl.dsp.exec_cmd(screenshotter))
 		hl.bind(mainMod .. " + D", hl.dsp.exec_cmd(discord))
+		hl.bind(mainMod .. " + ALT + PRINT", hl.dsp.exec_cmd(screenshotter))
 		
 		-- Move focus
 		hl.bind(mainMod .. " + h",  hl.dsp.focus({ direction = "left" }))
