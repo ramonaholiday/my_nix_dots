@@ -240,7 +240,6 @@
 	    tree
 	    tty-clock
         unzip
-	    vesktop
 	    vim
 	    vimPlugins.auto-pairs
 	    vlc

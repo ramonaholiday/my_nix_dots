@@ -151,7 +151,7 @@ let
 		hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
 		hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
 		hl.bind(mainMod .. " + ALT + P", hl.dsp.exec_cmd(screenshotter))
-		hl.bind(mainMod .. " + D", hl.dsp.exec_cmd("vesktop"))
+		hl.bind(mainMod .. " + D", hl.dsp.exec_cmd("xdg-open "https://discord.com/channels/@me""))
 		
 		-- Move focus
 		hl.bind(mainMod .. " + left",  hl.dsp.focus({ direction = "left" }))
