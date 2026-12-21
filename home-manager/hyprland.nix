@@ -13,6 +13,7 @@ let
 		local menu = "fuzzel"
 		local browser = "librewolf"
 		local screenshotter = "hyprshot --mode region --clipboard-only"
+		local discord = "xdg-open https://discord.com/channels/@me"
 		
 		hl.env("XCURSOR_SIZE", "24")
         hl.env("HYPRCURSOR_SIZE", "24")
@@ -151,7 +152,7 @@ let
 		hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
 		hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
 		hl.bind(mainMod .. " + ALT + P", hl.dsp.exec_cmd(screenshotter))
-		hl.bind(mainMod .. " + D", hl.dsp.exec_cmd("xdg-open "https://discord.com/channels/@me""))
+		hl.bind(mainMod .. " + D", hl.dsp.exec_cmd(discord))
 		
 		-- Move focus
 		hl.bind(mainMod .. " + left",  hl.dsp.focus({ direction = "left" }))
