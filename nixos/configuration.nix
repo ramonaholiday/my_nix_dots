@@ -144,7 +144,6 @@
         "wheel"
         "kvm"
       ];
-      shell = pkgs.zsh;
     };
     
     programs.zsh = {
@@ -231,7 +230,7 @@
 	    qbittorrent
 	    ranger
 	    sl
-	    starship
+	    #starship
 	    supertux
 	    supertuxkart
 	    swayidle
