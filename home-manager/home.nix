@@ -23,6 +23,7 @@
   	enable = true;
   	shellAliases = {
   		btw = "clear && hyfetch";
+  		cd = "z";
   		edconf = "cd ~/my_nix_dots && micro nixos/configuration.nix";
   		edflake = "cd ~/my_nix_dots && micro flake.nix";
   		edhome = "cd ~/my_nix_dots && micro home-manager/home.nix";
@@ -31,16 +32,15 @@
   		mntsda1_1 = "mount /dev/sda1 /mount/point1";
   		mntsda1_2 = "mount /dev/sda1 /mount/point2";
   		mntsda1_3 = "mount /dev/sda1 /mount/point3";
+  		rnu = "cd ~/my_nix_dots && ./rebuild.nu";
   		xopen = "xdg-open";
-  		cd = "z";
   	};
   initContent = ''
   	PROMPT=""$'\n'" %~ "$'\n'" > "
   	figlet -m smushmode zsh
   	cowsay -f tux Welcome to Zsh!
   '';
-  	#PROMPT=" 󱄅  %~ "$'\n'" > "
-  	zprof.enable = true;
+  	#zprof.enable = true;
   };
   
   imports = [
