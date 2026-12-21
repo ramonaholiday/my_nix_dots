@@ -35,7 +35,7 @@
   		cd = "z";
   	};
   initContent = ''
-  	PROMPT=" %~ "$'\n'" > "
+  	PROMPT=""$'\n'" %~ "$'\n'" > "
   	cowsay -f tux Welcome to Zsh!
   '';
   	#PROMPT=" 󱄅  %~ "$'\n'" > "
