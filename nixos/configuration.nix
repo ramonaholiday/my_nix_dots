@@ -126,7 +126,7 @@
           };
         }
       ];
-      ensureDefaultPrinter = "Dell_1250c";
+      ensureDefaultPrinter = "HP_Laser_107r";
     };
     
     services.blueman.enable = true;
