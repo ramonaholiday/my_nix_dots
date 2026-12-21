@@ -29,7 +29,6 @@
 			color13 = "#f6aab7";
 			color14 = "#7dcfff";
 			color15 = "#c0caf5";
-			shell = "zsh";
 			text_fg_override_threshold = "4.5 ratio";
 		};
 	};
