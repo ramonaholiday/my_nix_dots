@@ -120,7 +120,7 @@
           name = "HP_Laser_107r";
           location = "Home";
           deviceUri = "usb://HP/Laser%20103%20107%20108?serial=CNB1N1ZC4T";
-          model = "hp-tango.ppd.gz";
+          model = "HP/hp-tango.ppd.gz";
           ppdOptions = {
             PageSize = "A4";
           };
