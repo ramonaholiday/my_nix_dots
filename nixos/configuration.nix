@@ -114,6 +114,20 @@
     		hp-unified-linux-driver
     	];
     };
+    /*hardware.printers = {
+      ensurePrinters = [
+        {
+          name = "Dell_Laser_107r";
+          location = "Home";
+          deviceUri = "http://192.168.2.155:631/printers/Dell_Laser_107c";
+          model = "drv:///sample.drv/generic.ppd";
+          ppdOptions = {
+            PageSize = "A4";
+          };
+        }
+      ];
+      ensureDefaultPrinter = "Dell_1250c";
+    };*/
     
     services.blueman.enable = true;
     hardware.bluetooth = {
@@ -252,6 +266,7 @@
 	    tree
 	    tty-clock
         unzip
+        usbutils
 	    vim
 	    vimPlugins.auto-pairs
 	    vlc
