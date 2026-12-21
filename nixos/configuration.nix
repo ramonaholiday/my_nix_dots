@@ -167,7 +167,7 @@
       localNetworkGameTransfers.openFirewall = true;
     };
 
-    programs.starship = {
+    /*programs.starship = {
       enable = true;
       settings = {
         add_newline = true;
@@ -179,7 +179,7 @@
           error_symbol = "[✗](bold red) ";
         };
       };
-    };
+    };*/
     
     environment.systemPackages = with pkgs; [
 	    adwsteamgtk
@@ -202,7 +202,7 @@
 	    htop
 	    hyfetch
 	    hypridle
-	    hyprlauncher
+	    #hyprlauncher
 	    hyprlock
 	    hyprpaper
 	    hyprpicker
@@ -248,7 +248,6 @@
 	    wine
 	    wl-clipboard
 	    xwayland-satellite
-	    ytui-music
     (pkgs.catppuccin-sddm.override {
           flavor = "mocha";
           accent = "mauve";
