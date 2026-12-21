@@ -129,7 +129,7 @@
       ensureDefaultPrinter = "HP_Laser_107r";
     };
     environment.etc."ipp-usb/quirks/99-local.conf".text = ''
-      [HP Laser 107a]
+      [HP Inc. HP Laser 107a]
       blacklist = false
     '';
     
