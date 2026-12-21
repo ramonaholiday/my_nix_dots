@@ -40,6 +40,7 @@
   	cowsay -f tux Welcome to Zsh!
   '';
   	#PROMPT=" 󱄅  %~ "$'\n'" > "
+  	zprof.enable = true;
   };
   
   imports = [

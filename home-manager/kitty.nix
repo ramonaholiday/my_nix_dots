@@ -30,6 +30,7 @@
 			color14 = "#7dcfff";
 			color15 = "#c0caf5";
 			text_fg_override_threshold = "4.5 ratio";
+			shell = "zsh";
 		};
 	};
 }
