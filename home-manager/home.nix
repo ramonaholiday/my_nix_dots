@@ -28,10 +28,15 @@
   	enable = true;
   	shellAliases = {
   		btw = "clear && hyfetch";
-  		edit-config = "cd ~/my_nix_dots && micro nixos/configuration.nix";
-  		edit-flake = "cd ~/my_nix_dots && micro flake.nix";
-  		edit-home = "cd ~/my_nix_dots && micro home-manager/home.nix";
-  		edit-hypr = "cd ~/my_nix_dots && micro home-manager/hyprland.nix";
+  		edconf = "cd ~/my_nix_dots && micro nixos/configuration.nix";
+  		edflake = "cd ~/my_nix_dots && micro flake.nix";
+  		edhome = "cd ~/my_nix_dots && micro home-manager/home.nix";
+  		edhypr = "cd ~/my_nix_dots && micro home-manager/hyprland.nix";
+  		mntsda1_0 = "mount /dev/sda1 /mount/point0";
+  		mntsda1_1 = "mount /dev/sda1 /mount/point1";
+  		mntsda1_2 = "mount /dev/sda1 /mount/point2";
+  		mntsda1_3 = "mount /dev/sda1 /mount/point3";
+  		xopen = "xdg-open";
   		cd = "z";
   	};
   initContent = ''
