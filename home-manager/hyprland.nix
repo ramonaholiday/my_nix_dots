@@ -21,10 +21,10 @@ let
 
 		hl.config({
 		    general = {
-		        gaps_in  = 0,
+		        gaps_in  = 5,
 		        gaps_out = 0,
 		
-		        border_size = 3,
+		        border_size = 5,
 		
 		        col = {
 		            active_border   = { colors = {"rgba(cba6f7ff)"}, angle = 0 },
