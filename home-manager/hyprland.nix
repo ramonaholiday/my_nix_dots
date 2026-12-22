@@ -149,7 +149,7 @@ let
 		-- Execute stuff
 		hl.bind(mainMod .. " + M", hl.dsp.exec_cmd(fileManager))
 		hl.bind(mainMod .. " + F", hl.dsp.window.float({ action = "toggle" }))
-		hl.bind("SUPER_L", hl.dsp.exec_cmd(menu))
+		hl.bind(mainMod .. " + ENTER", hl.dsp.exec_cmd(menu))
 		hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
 		hl.bind(mainMod .. " + D", hl.dsp.exec_cmd(discord))
 		hl.bind(mainMod .. " + ALT + PRINT", hl.dsp.exec_cmd(screenshotter))
