@@ -19,16 +19,16 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    caelestia = {
+    /*caelestia = {
     	url = "github:caelestia-dots/shell";
       inputs.nixpkgs.follows = "nixpkgs";
-    };
+    };*/
     
   };
 
   outputs = {
     self,
-    caelestia,
+    #caelestia,
     catppuccin,
     fjordlauncher,
     home-manager,
@@ -87,7 +87,8 @@
           	{pkgs, ...}:
           	{
           		environment.systemPackages = [
-          			fjordlauncher.packages.${pkgs.system}.fjordlauncher
+          			fjordlauncher.packages.${pkgs.stdenv.hostPlatform.system}.fjordlauncher
+          			#inputs.caelestia.packages.${pkgs.stdenv.hostPlatform.system}.default
           		];
           	}
           )
