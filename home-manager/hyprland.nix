@@ -38,7 +38,7 @@ let
 		    },
 		
 		    decoration = {
-		        rounding = 0,
+		        rounding = 5,
 		        rounding_power = 5,
 		        active_opacity = 1,
 		        inactive_opacity = 1,
@@ -57,7 +57,7 @@ let
 		    },
 		
 		    animations = {
-		        enabled = false,
+		        enabled = true,
 		    },
 		})
 		
