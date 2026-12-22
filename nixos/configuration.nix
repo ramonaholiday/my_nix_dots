@@ -270,6 +270,7 @@
 	    toilet
 	    tree
 	    tty-clock
+	    ungoogled-chromium
         unzip
         usbutils
 	    vim
