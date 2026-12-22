@@ -18,16 +18,22 @@
       url = "github:noctalia-dev/noctalia";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    caelestia = {
+    	url = "github:caelestia-dots/shell";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     
   };
 
   outputs = {
     self,
-    nixpkgs,
-    home-manager,
-    fjordlauncher,
-    noctalia,
+    caelestia,
     catppuccin,
+    fjordlauncher,
+    home-manager,
+    nixpkgs,
+    noctalia,
     ...
   } @ inputs: let
     inherit (self) outputs;
