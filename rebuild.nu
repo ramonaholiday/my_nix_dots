@@ -1,5 +1,5 @@
 #! /usr/bin/env nix-shell
-#! nix-shell -i nu -p nushell
+#! nix-shell -i nu -p nushell git
 
 def "check_folder_in_git" [folder: string] {
   echo $"checking ($folder)"

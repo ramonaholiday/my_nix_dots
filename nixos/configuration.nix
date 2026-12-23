@@ -223,7 +223,6 @@
 		chromium
 		cmatrix
 		cowsay
-		doas
 		durdraw
 		extremetuxracer
 		fastfetch
