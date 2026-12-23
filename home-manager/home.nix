@@ -47,7 +47,8 @@
   	./fastfetch.nix
   	./fuzzel.nix
   	./hyprland.nix
-  	./kitty.nix
+        ./kitty.nix
+        ./noctalia.nix
   	./vim.nix
   	./themes.nix
 	./vim.nix
