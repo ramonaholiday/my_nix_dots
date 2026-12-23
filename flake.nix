@@ -18,17 +18,11 @@
       url = "github:noctalia-dev/noctalia";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-
-    /*caelestia = {
-    	url = "github:caelestia-dots/shell";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };*/
     
   };
 
   outputs = {
     self,
-    #caelestia,
     catppuccin,
     fjordlauncher,
     home-manager,
@@ -78,6 +72,7 @@
             	        "x-scheme-handler/https" = "librewolf.desktop";
             	        "x-scheme-handler/about" = "librewolf.desktop";
             	        "x-scheme-handler/unknown" = "librewolf.desktop";
+            	        
             	      };
             	    };
             	    xdg.configFile."mimeapps.list".force = true;
@@ -88,7 +83,6 @@
           	{
           		environment.systemPackages = [
           			fjordlauncher.packages.${pkgs.stdenv.hostPlatform.system}.fjordlauncher
-          			#inputs.caelestia.packages.${pkgs.stdenv.hostPlatform.system}.default
           		];
           	}
           )

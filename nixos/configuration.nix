@@ -227,6 +227,7 @@
 	    extremetuxracer
 	    fastfetch
 	    figlet
+	    file
 	    gcc
 	    geode-cli
 	    git
