@@ -67,12 +67,15 @@
             	    xdg.mimeApps = {
             	      enable = true;
             	      defaultApplications = {
+            	        "application.json" = "micro.desktop";
+            	        "audio/mpeg" = "vlc.desktop";
             	        "text/html" = "librewolf.desktop";
+            	        "text/plain" = "micro.desktop";
+            	        "video/mp4" = "vlc.desktop";
+            	        "x-scheme-handler/about" = "librewolf.desktop";
             	        "x-scheme-handler/http" = "librewolf.desktop";
             	        "x-scheme-handler/https" = "librewolf.desktop";
-            	        "x-scheme-handler/about" = "librewolf.desktop";
             	        "x-scheme-handler/unknown" = "librewolf.desktop";
-            	        
             	      };
             	    };
             	    xdg.configFile."mimeapps.list".force = true;
