@@ -161,6 +161,12 @@
 	    ];
           };
 
+          /*services.power-profiles-daemon = {
+            enable = true;
+          };*/
+          services.tuned.enable = true;
+          services.upower.enable = true;
+
 	#DO NOT CHANGE THE USERNAME
 	#DO NOT CHANGE THE USERNAME
 	#DO NOT CHANGE THE USERNAME
@@ -215,8 +221,8 @@
 		adwsteamgtk
 		ardour
 		brightnessctl
-		cava
 		catppuccin-cursors
+		cava
 		cbonsai
 		chromium
 		cmatrix
@@ -239,7 +245,6 @@
 		hyprpolkitagent
 		hyprshot
 		hyprshutdown
-		hyprsunset
 		inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
 		jq
 		kdePackages.kamoso
@@ -277,6 +282,8 @@
 		wine
 		wl-clipboard
 		xwayland-satellite
+                hyprsunset
+                toml2nix
 		(pkgs.catppuccin-sddm.override {
 			flavor = "mocha";
 			accent = "mauve";

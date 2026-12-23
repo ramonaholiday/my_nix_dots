@@ -61,16 +61,18 @@
             	        wallpaper = {
             	          enabled = true;
             	          default.path = "~/Pictures/nixos.jpg";
-            	        };
+                        };
+
+                        
             	      };
             	    };
             	    xdg.mimeApps = {
             	      enable = true;
             	      defaultApplications = {
-            	        "application.json" = "micro.desktop";
+            	        "application.json" = "vim.desktop";
             	        "audio/mpeg" = "vlc.desktop";
             	        "text/html" = "librewolf.desktop";
-            	        "text/plain" = "micro.desktop";
+            	        "text/plain" = "vim.desktop";
             	        "video/mp4" = "vlc.desktop";
             	        "x-scheme-handler/about" = "librewolf.desktop";
             	        "x-scheme-handler/http" = "librewolf.desktop";
