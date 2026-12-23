@@ -67,9 +67,15 @@
       kdePackages.plasma-systemmonitor
       kdePackages.spectacle
       kdePackages.systemsettings
-  ];*/
+      ];*/
 
-    programs.hyprland = {
+      nix.gc = {
+        automatic = true;
+        dates = "weekly";
+        options = "--delete-older-than 14d";
+      };
+
+  programs.hyprland = {
       enable = true;
       xwayland.enable = true;
     };
