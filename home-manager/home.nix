@@ -12,10 +12,10 @@
   	enable = true;
   	shellAliases = {
   		btw = "clear && hyfetch";
-  		edconfig = "cd ~/my_nix_dots && micro nixos/configuration.nix";
-  		edflake = "cd ~/my_nix_dots && micro flake.nix";
-  		edhome = "cd ~/my_nix_dots && micro home-manager/home.nix";
-  		edhypr = "cd ~/my_nix_dots && micro home-manager/hyprland.nix";
+  		edconfig = "cd ~/my_nixos_config && micro nixos/configuration.nix";
+  		edflake = "cd ~/my_nixos_config && micro flake.nix";
+  		edhome = "cd ~/my_nixos_config && micro home-manager/home.nix";
+  		edhypr = "cd ~/my_nixos_config && micro home-manager/hyprland.nix";
   	};
   };
   
@@ -23,15 +23,15 @@
   	enable = true;
   	shellAliases = {
   		btw = "clear && hyfetch";
-  		edconf = "cd ~/my_nix_dots && micro nixos/configuration.nix";
-  		edflake = "cd ~/my_nix_dots && micro flake.nix";
-  		edhome = "cd ~/my_nix_dots && micro home-manager/home.nix";
-  		edhypr = "cd ~/my_nix_dots && micro home-manager/hyprland.nix";
+  		edconf = "cd ~/my_nixos_config && micro nixos/configuration.nix";
+  		edflake = "cd ~/my_nixos_config && micro flake.nix";
+  		edhome = "cd ~/my_nixos_config && micro home-manager/home.nix";
+  		edhypr = "cd ~/my_nixos_config && micro home-manager/hyprland.nix";
   		mntsda1_0 = "mount /dev/sda1 /mount/point0";
   		mntsda1_1 = "mount /dev/sda1 /mount/point1";
   		mntsda1_2 = "mount /dev/sda1 /mount/point2";
   		mntsda1_3 = "mount /dev/sda1 /mount/point3";
-  		rebuild-nu = "cd ~/my_nix_dots && ./rebuild.nu -f";
+  		rebuild-nu = "cd ~/my_nixos_config && ./rebuild.nu -f";
   		xopen = "xdg-open";
   	};
   initContent = ''
