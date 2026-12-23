@@ -24,7 +24,7 @@ let
 		        gaps_in  = 5,
 		        gaps_out = 10,
 		
-		        border_size = 5,
+		        border_size = 3,
 		
 		        col = {
 		            active_border   = { colors = {"rgba(cba6f7ff)"}, angle = 0 },
