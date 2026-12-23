@@ -12,10 +12,10 @@
   	enable = true;
   	shellAliases = {
   		btw = "clear && hyfetch";
-  		edconfig = "cd ~/my_nixos_config && micro nixos/configuration.nix";
-  		edflake = "cd ~/my_nixos_config && micro flake.nix";
-  		edhome = "cd ~/my_nixos_config && micro home-manager/home.nix";
-  		edhypr = "cd ~/my_nixos_config && micro home-manager/hyprland.nix";
+  		edconfig = "cd ~/my_nixos_config && vim nixos/configuration.nix";
+  		edflake = "cd ~/my_nixos_config && vim flake.nix";
+  		edhome = "cd ~/my_nixos_config && vim home-manager/home.nix";
+  		edhypr = "cd ~/my_nixos_config && vim home-manager/hyprland.nix";
   	};
   };
   
@@ -23,10 +23,10 @@
   	enable = true;
   	shellAliases = {
   		btw = "clear && hyfetch";
-  		edconf = "cd ~/my_nixos_config && micro nixos/configuration.nix";
-  		edflake = "cd ~/my_nixos_config && micro flake.nix";
-  		edhome = "cd ~/my_nixos_config && micro home-manager/home.nix";
-  		edhypr = "cd ~/my_nixos_config && micro home-manager/hyprland.nix";
+  		edconf = "cd ~/my_nixos_config && vim nixos/configuration.nix";
+  		edflake = "cd ~/my_nixos_config && vim flake.nix";
+  		edhome = "cd ~/my_nixos_config && vim home-manager/home.nix";
+  		edhypr = "cd ~/my_nixos_config && vim home-manager/hyprland.nix";
   		mntsda1_0 = "mount /dev/sda1 /mount/point0";
   		mntsda1_1 = "mount /dev/sda1 /mount/point1";
   		mntsda1_2 = "mount /dev/sda1 /mount/point2";
@@ -48,7 +48,7 @@
   	./fuzzel.nix
   	./hyprland.nix
   	./kitty.nix
-  	./micro.nix
+  	./vim.nix
   	./themes.nix
 	./vim.nix
   ];

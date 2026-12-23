@@ -15,6 +15,7 @@
     "flakes"
   ];
 
+  security.doas.enable = true;
 
   networking.hostName = "nixos";
   # networking.proxy.default = "http://user:password@proxy:port/";
@@ -213,79 +214,76 @@
     };*/
     
     environment.systemPackages = with pkgs; [
-	    adwsteamgtk
-   	    #anyrun
-    	    ardour
-            brightnessctl
-            cava
-            catppuccin-cursors
-    	    cbonsai
-	    chromium
-            cmatrix
-    	    cowsay
-            durdraw
-	    extremetuxracer
-	    fastfetch
-	    figlet
-	    file
-	    gcc
-	    geode-cli
-	    git
-	    github-cli
-	    htop
-	    hyfetch
-	    hypridle
-	    #hyprlauncher
-	    hyprlock
-	    hyprpaper
-	    hyprpicker
-	    hyprpolkitagent
-	    hyprshot
-	    hyprshutdown
-	    hyprsunset
-	    inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
-            jq
-	    kdePackages.kamoso
-	    kdePackages.kdenlive
-	    kdePackages.kmines
-	    kitty
-	    krita
-	    lavat
-	    libreoffice
-	    librewolf
-	    links2
-	    luciole
-	    mako
-	    micro
-	    nix-search-tv
-	    papirus-icon-theme
-	    pfetch
-	    python3
-	    qbittorrent
-	    ranger
-	    sl
-	    #starship
-	    supertux
-	    supertuxkart
-	    swayidle
-	    swaylock
-	    toilet
-	    tree
-	    tty-clock
-            unzip
-            usbutils
-	    vim
-	    vimPlugins.auto-pairs
-	    vlc
-	    vmpk
-	    wget
-	    wine
-	    wl-clipboard
-	    xwayland-satellite
-            (pkgs.catppuccin-sddm.override {
-              flavor = "mocha";
-              accent = "mauve";
-            })
+		adwsteamgtk
+		ardour
+		brightnessctl
+		cava
+		catppuccin-cursors
+		cbonsai
+		chromium
+		cmatrix
+		cowsay
+		doas
+		durdraw
+		extremetuxracer
+		fastfetch
+		figlet
+		file
+		gcc
+		geode-cli
+		git
+		github-cli
+		htop
+		hyfetch
+		hypridle
+		hyprlock
+		hyprpaper
+		hyprpicker
+		hyprpolkitagent
+		hyprshot
+		hyprshutdown
+		hyprsunset
+		inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
+		jq
+		kdePackages.kamoso
+		kdePackages.kdenlive
+		kdePackages.kmines
+		kitty
+		krita
+		lavat
+		libreoffice
+		librewolf
+		links2
+		luciole
+		mako
+		micro
+		nix-search-tv
+		nushell
+		papirus-icon-theme
+		pfetch
+		python3
+		qbittorrent
+		ranger
+		sl
+		supertux
+		supertuxkart
+		toilet
+		tree
+		tty-clock
+		unzip
+		usbutils
+		vim
+		vimPlugins.auto-pairs
+		vlc
+		vmpk
+		wget
+		wine
+		wl-clipboard
+		xwayland-satellite
+		(pkgs.catppuccin-sddm.override {
+			flavor = "mocha";
+			accent = "mauve";
+		})
    ];
 
   fonts = {
