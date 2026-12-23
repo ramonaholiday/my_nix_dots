@@ -11,7 +11,8 @@ let
 		local terminal    = "kitty"
 		local fileManager = "luciole"
 		local menu = "fuzzel"
-		local browser = "librewolf"
+		local browser1 = "librewolf"
+		local browser2 = "chromium"
 		local screenshotter = "hyprshot --mode region --clipboard-only"
 		local discord = "xdg-open https://discord.com/channels/@me"
 		
@@ -150,7 +151,8 @@ let
 		hl.bind(mainMod .. " + M", hl.dsp.exec_cmd(fileManager))
 		hl.bind(mainMod .. " + F", hl.dsp.window.float({ action = "toggle" }))
 		hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
-		hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
+		hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser1))
+		hl.bind(mainMod .. " + SHIFT + B", hl.dsp.exec_cmd(browser2))
 		hl.bind(mainMod .. " + D", hl.dsp.exec_cmd(discord))
 		hl.bind(mainMod .. " + PRINT", hl.dsp.exec_cmd(screenshotter))
 		
