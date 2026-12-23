@@ -283,7 +283,7 @@
 		wl-clipboard
 		xwayland-satellite
                 hyprsunset
-                toml2nix
+                nix-converter
 		(pkgs.catppuccin-sddm.override {
 			flavor = "mocha";
 			accent = "mauve";
