@@ -214,15 +214,16 @@
     
     environment.systemPackages = with pkgs; [
 	    adwsteamgtk
-   		#anyrun
-    	ardour
-    	brightnessctl
-    	cava
-    	catppuccin-cursors
-    	cbonsai
-    	cmatrix
-    	cowsay
-    	durdraw
+   	    #anyrun
+    	    ardour
+            brightnessctl
+            cava
+            catppuccin-cursors
+    	    cbonsai
+	    chromium
+            cmatrix
+    	    cowsay
+            durdraw
 	    extremetuxracer
 	    fastfetch
 	    figlet
@@ -242,7 +243,7 @@
 	    hyprshutdown
 	    hyprsunset
 	    inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
-        jq
+            jq
 	    kdePackages.kamoso
 	    kdePackages.kdenlive
 	    kdePackages.kmines
@@ -270,9 +271,8 @@
 	    toilet
 	    tree
 	    tty-clock
-	    ungoogled-chromium
-        unzip
-        usbutils
+            unzip
+            usbutils
 	    vim
 	    vimPlugins.auto-pairs
 	    vlc
@@ -281,10 +281,10 @@
 	    wine
 	    wl-clipboard
 	    xwayland-satellite
-    (pkgs.catppuccin-sddm.override {
-          flavor = "mocha";
-          accent = "mauve";
-        })
+            (pkgs.catppuccin-sddm.override {
+              flavor = "mocha";
+              accent = "mauve";
+            })
    ];
 
   fonts = {
