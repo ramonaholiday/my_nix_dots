@@ -101,7 +101,7 @@ let
 		
 		hl.config({
 		    scrolling = {
-		        fullscreen_on_one_column = true,
+                        fullscreen_on_one_column = false,
 		    },
 		})
 		
@@ -211,7 +211,9 @@ let
 		    match = { class = "hyprland-run" },
 		    move  = "20 monitor_h-120",
 		    float = true,
-		})
+                })
+
+                hl.window_rule({ name = "librewolfscrollwidth", match = { class = "librewolf" }, scrolling_width = 1 })
 		
 		hl.on("hyprland.start", function()
 		  hl.exec_cmd("noctalia")
