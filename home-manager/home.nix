@@ -32,7 +32,8 @@
   		mntsda1_2 = "mount /dev/sda1 /mount/point2";
   		mntsda1_3 = "mount /dev/sda1 /mount/point3";
   		rb = "cd ~/my_nixos_config && ./rebuild.nu -f";
-  		xopen = "xdg-open";
+                pwoeroff = "poweroff";
+                xopen = "xdg-open";
   	};
   initContent = ''
   	PROMPT=""$'\n'" %~ "$'\n'" > "
