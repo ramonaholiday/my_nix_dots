@@ -31,7 +31,7 @@
   		mntsda1_1 = "mount /dev/sda1 /mount/point1";
   		mntsda1_2 = "mount /dev/sda1 /mount/point2";
   		mntsda1_3 = "mount /dev/sda1 /mount/point3";
-  		rebuild-nu = "cd ~/my_nixos_config && ./rebuild.nu -f";
+  		rb = "cd ~/my_nixos_config && ./rebuild.nu -f";
   		xopen = "xdg-open";
   	};
   initContent = ''

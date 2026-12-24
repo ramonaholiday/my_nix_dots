@@ -237,7 +237,6 @@
 		extremetuxracer
 		fastfetch
 		figlet
-		file
 		gcc
 		geode-cli
 		git
@@ -288,6 +287,8 @@
 		wine
 		wl-clipboard
 		xwayland-satellite
+                file
+                fortune
                 hyprsunset
                 nix-converter
 		(pkgs.catppuccin-sddm.override {
