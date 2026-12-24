@@ -33,6 +33,7 @@
   		mntsda1_3 = "mount /dev/sda1 /mount/point3";
   		rb = "cd ~/my_nixos_config && ./rebuild.nu -f";
                 pwoeroff = "poweroff";
+                vim = "nvim";
                 xopen = "xdg-open";
   	};
   initContent = ''

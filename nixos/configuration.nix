@@ -222,7 +222,9 @@
         };
       };
     };*/
-    
+
+    virtualisation.virtualbox.host.enable = true;
+
     environment.systemPackages = with pkgs; [
 		adwsteamgtk
 		ardour
@@ -264,6 +266,7 @@
 		luciole
 		mako
 		micro
+		neovim
 		nix-search-tv
 		nushell
 		papirus-icon-theme
@@ -279,8 +282,6 @@
 		tty-clock
 		unzip
 		usbutils
-		vim
-		vimPlugins.auto-pairs
 		vlc
 		vmpk
 		wget
@@ -291,6 +292,7 @@
                 fortune
                 hyprsunset
                 nix-converter
+                virtualbox
 		(pkgs.catppuccin-sddm.override {
 			flavor = "mocha";
 			accent = "mauve";
