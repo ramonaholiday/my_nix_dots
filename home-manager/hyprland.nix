@@ -22,8 +22,8 @@ let
 
 		hl.config({
 		    general = {
-		        gaps_in  = 0,
-		        gaps_out = 0,
+		        gaps_in  = 5,
+		        gaps_out = 10,
 		
 		        border_size = 1,
 		
@@ -39,7 +39,7 @@ let
 		    },
 		
 		    decoration = {
-		        rounding = 0,
+		        rounding = 10,
 		        rounding_power = 5,
 		        active_opacity = 1,
 		        inactive_opacity = 1,
