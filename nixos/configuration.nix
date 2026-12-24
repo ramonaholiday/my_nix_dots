@@ -266,7 +266,8 @@
 		luciole
 		mako
 		micro
-		neovim
+		vim
+		vimPlugins.auto-pairs
 		nix-search-tv
 		nushell
 		papirus-icon-theme

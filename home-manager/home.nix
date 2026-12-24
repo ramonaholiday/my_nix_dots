@@ -46,14 +46,13 @@
   
   imports = [
   	#./anyrun.nix
+  	./vim.nix
   	./fastfetch.nix
   	./fuzzel.nix
   	./hyprland.nix
+  	./themes.nix
         ./kitty.nix
         ./noctalia.nix
-  	./vim.nix
-  	./themes.nix
-	./vim.nix
   ];
   
   services.hyprpolkitagent.enable = true;
