@@ -214,6 +214,7 @@ let
                 })
 
                 hl.window_rule({ name = "librewolfscrollwidth", match = { class = "librewolf" }, scrolling_width = 1 })
+                hl.window_rule({ name = "chromiumscrollwidth", match = { class = "chromium" }, scrolling_width = 1 })
 		
 		hl.on("hyprland.start", function()
 		  hl.exec_cmd("noctalia")
