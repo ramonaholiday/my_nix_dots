@@ -268,7 +268,6 @@
 		nix-search-tv
 		nushell
                 papirus-icon-theme
-                pcmanfm
 		pfetch
 		python3
 		qbittorrent
