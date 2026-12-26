@@ -4,7 +4,7 @@
 		enable = true;
 		settings = {
 			main = {
-				icon-theme = "pkgs.papirus-icon-theme";
+				icon_theme = "pkgs.papirus-icon-theme";
 			};
 			colors = {
 				background = "1e1e2ebf";

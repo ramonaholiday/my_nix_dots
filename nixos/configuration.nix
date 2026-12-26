@@ -264,7 +264,6 @@
 		links2
 		luciole
 		mako
-		micro
 		nix-search-tv
 		nushell
                 papirus-icon-theme
@@ -290,7 +289,6 @@
                 fortune
                 hyprsunset
                 nix-converter
-                virtualbox
                 wl-clipboard
                 xinit
 		(pkgs.catppuccin-sddm.override {
