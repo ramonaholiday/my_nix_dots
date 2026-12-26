@@ -38,7 +38,7 @@
   services.displayManager = {
   	defaultSession = "hyprland";
   	sddm = {
-  		enable = false;
+  		enable = true;
   		theme = "catppuccin-mocha-mauve";
   		wayland.enable = true;
   	};
