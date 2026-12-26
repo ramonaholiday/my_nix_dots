@@ -4,964 +4,953 @@
 	            	      enable = true;
 	            	
 	            	      settings = {
-	            	        "brightness" = {
-	            	          "minimum_brightness" = 0;
-	            	          "scheduled_day_brightness" = 1;
-	            	          "scheduled_night_brightness" = 0.5;
-	            	          "sync_all_monitors" = false;
-	            	          "enable_ddcutil" = false;
-	            	          "enable_scheduled_brightness" = false;
-	            	          "ignore_mmids" = [];
-	            	        };
-	            	        "control_center" = {
-	            	          "hidden_tabs" = [];
-	            	          "show_session_button" = true;
-	            	          "sidebar" = "full";
-	            	          "show_avatar_border" = true;
-	            	          "show_shortcut_labels" = true;
-	            	          "sidebar_section" = "full";
-	            	          "width" = 700;
-	            	          "calendar" = {
-	            	            "show_events_location" = false;
-	            	            "show_week_numbers" = true;
-	            	            "hide_past_events" = false;
-	            	            "past_events_threshold_minutes" = 30;
-	            	            "show_events_card" = false;
-	            	          };
-	            	          "media" = {
-	            	            "show_visualizer" = true;
-	            	          };
-	            	          "shortcuts" = [
-	            	            {
-	            	              "type" = "wifi";
-	            	            }
-	            	            {
-	            	              "type" = "bluetooth";
-	            	            }
-	            	            {
-	            	              "type" = "caffeine";
-	            	            }
-	            	            {
-	            	              "type" = "nightlight";
-	            	            }
-	            	            {
-	            	              "type" = "notification";
-	            	            }
-	            	            {
-	            	              "type" = "power_profile";
-	            	            }
-	            	          ];
-	            	        };
-	            	        "keybinds" = {
-	            	          "category_next" = [
-	            	            "Ctrl+Tab"
-	            	          ];
-	            	          "category_previous" = [
-	            	            "Ctrl+Shift+ISO_Left_Tab"
-	            	          ];
-	            	          "copy" = [
-	            	            "Ctrl+c"
-	            	          ];
-	            	          "delete" = [
-	            	            "Delete"
-	            	          ];
-	            	          "left" = [
-	            	            "Left"
-	            	          ];
-	            	          "save" = [
-	            	            "Ctrl+s"
-	            	          ];
-	            	          "select_all" = [
-	            	            "Ctrl+a"
-	            	          ];
-	            	          "tab_previous" = [
-	            	            "Shift+ISO_Left_Tab"
-	            	          ];
-	            	          "cancel" = [
-	            	            "Escape"
-	            	          ];
-	            	          "down" = [
-	            	            "Down"
-	            	          ];
-	            	          "right" = [
-	            	            "Right"
-	            	          ];
-	            	          "tab_next" = [
-	            	            "Tab"
-	            	          ];
-	            	          "up" = [
-	            	            "Up"
-	            	          ];
-	            	          "validate" = [
-	            	            "Return"
-	            	            "KP_Enter"
-	            	            "space"
-	            	          ];
-	            	        };
-	            	        "nightlight" = {
-	            	          "temperature_night" = 4000;
-	            	          "enabled" = false;
-	            	          "force" = false;
-	            	          "temperature_day" = 6500;
-	            	        };
-	            	        "plugin_settings" = {};
-	            	        "wallpaper" = {
-	            	          "directory" = "";
-	            	          "directory_dark" = "";
-	            	          "directory_light" = "";
-	            	          "edge_smoothness" = 0.30000001192092896;
-	            	          "fill_color" = "";
-	            	          "fill_mode" = "crop";
-	            	          "per_monitor_directories" = false;
-	            	          "sync_transitions" = true;
-	            	          "enabled" = true;
-	            	          "transition" = [
-	            	            "fade"
-	            	            "wipe"
-	            	            "disc"
-	            	            "stripes"
-	            	            "zoom"
-	            	            "honeycomb"
-	            	            "vortex"
-	            	            "pixel"
-	            	            "diamond"
-	            	            "golden"
-	            	            "melt"
-	            	            "crt"
-	            	          ];
-	            	          "transition_duration" = 1500;
-	            	          "transition_on_startup" = false;
-	            	          "automation" = {
-	            	            "order" = "random";
-	            	            "pause_on_fullscreen" = false;
-	            	            "recursive" = false;
-	            	            "enabled" = false;
-	            	            "interval_seconds" = 1800;
-	            	          };
-	            	        };
-	            	        "bluetooth" = {
-	            	          "connect_when_enabled" = false;
-	            	          "connection_notifications" = false;
-	            	        };
-	            	        "location" = {
-	            	          "sunrise" = "";
-	            	          "sunset" = "";
-	            	          "address" = "";
-	            	          "auto_locate" = false;
-	            	          "custom_schedule" = false;
-	            	        };
-	            	        "calendar" = {
-	            	          "event_time_format" = "%H:%M";
-	            	          "refresh_minutes" = 15;
-	            	          "reminders" = {
-	            	            "all_day_digest_time" = "09:00";
-	            	            "default_lead_minutes" = 10;
-	            	            "enabled" = true;
-	            	            "use_event_reminders" = true;
-	            	          };
-	            	          "dedupe_events" = false;
-	            	          "dedupe_ignore_patterns" = [];
-	            	          "enabled" = false;
-	            	          "event_date_format" = "%A %e %B";
-	            	        };
-	            	        "hooks" = {
-	            	          "wifi_enabled" = [];
-	            	          "battery_percentage_changed" = [];
-	            	          "bluetooth_disabled" = [];
-	            	          "battery_discharging" = [];
-	            	          "colors_changed" = [];
-	            	          "power_profile_changed" = [];
-	            	          "rebooting" = [];
-	            	          "battery_plugged" = [];
-	            	          "logging_out" = [];
-	            	          "session_locked" = [];
-	            	          "session_unlocked" = [];
-	            	          "theme_mode_changed" = [];
-	            	          "wallpaper_changed" = [];
-	            	          "battery_charging" = [];
-	            	          "bluetooth_enabled" = [];
-	            	          "shutting_down" = [];
-	            	          "started" = [];
-	            	          "wifi_disabled" = [];
-	            	        };
-	            	        "notification" = {
-	            	          "layer" = "overlay";
-	            	          "max_visible" = 0;
-	            	          "offset_x" = 20;
-	            	          "offset_y" = 8;
-	            	          "show_app_name" = true;
-	            	          "collapse_on_dismiss" = true;
-	            	          "follow_focused_output" = false;
-	            	          "group_by_app" = true;
-	            	          "show_progress_bar" = true;
-	            	          "width" = 360;
-	            	          "border_color" = "outline_variant";
-	            	          "border_width" = 1;
-	            	          "history_retention_hours" = 0;
-	            	          "keep_dismissed_in_history" = true;
-	            	          "newest_on_edge" = false;
-	            	          "show_actions" = true;
-	            	          "background_opacity" = 0.9700000286102295;
-	            	          "border" = true;
-	            	          "position" = "top_right";
-	            	          "scale" = 1;
-	            	          "monitors" = [];
-	            	          "colorize_icons" = false;
-	            	          "enable_daemon" = true;
-	            	        };
-	            	        "weather" = {
-	            	          "effects" = true;
-	            	          "enabled" = true;
-	            	          "refresh_minutes" = 30;
-	            	          "unit" = "metric";
-	            	        };
-	            	        "bar" = {
-	            	          "order" = [
-	            	            "default"
-	            	          ];
-	            	          "default" = {
-	            	            "auto_hide_delay_ms" = 0;
-	            	            "border_width" = 1;
-	            	            "capsule_fill" = "surface_container";
-	            	            "compositor_blur" = true;
+	            	        "accessibility" = {
 	            	            "font_scale" = 1;
-	            	            "margin_opposite_edge" = 0;
-	            	            "show_on_workspace_switch" = true;
-	            	            "smart_auto_hide" = false;
-	            	            "auto_hide_reserve_space" = true;
-	            	            "border" = "primary";
-	            	            "capsule" = true;
-	            	            "hover_highlight" = true;
-	            	            "panel_overlap" = 0;
-	            	            "radius_top_right" = 0;
-	            	            "thickness" = 30;
-	            	            "dead_zone" = {
-	            	              "click_through" = false;
+	            	            "high_contrast" = false;
+	            	            "ui_scale" = 1;
+	            	          };
+	            	          "bluetooth" = {
+	            	            "connect_when_enabled" = false;
+	            	            "connection_notifications" = false;
+	            	          };
+	            	          "brightness" = {
+	            	            "enable_scheduled_brightness" = false;
+	            	            "ignore_mmids" = [];
+	            	            "minimum_brightness" = 0;
+	            	            "scheduled_day_brightness" = 1;
+	            	            "scheduled_night_brightness" = 0.5;
+	            	            "sync_all_monitors" = false;
+	            	            "enable_ddcutil" = false;
+	            	          };
+	            	          "hot_corners" = {
+	            	            "top_left" = {
+	            	              "action" = "launcher";
+	            	              "command" = "";
 	            	            };
-	            	            "capsule_opacity" = 1;
-	            	            "capsule_thickness" = 0.6700000166893005;
-	            	            "color" = "primary";
-	            	            "margin_edge" = 0;
-	            	            "capsule_border_width" = 1;
-	            	            "capsule_radius" = 8;
+	            	            "top_right" = {
+	            	              "action" = "none";
+	            	              "command" = "";
+	            	            };
+	            	            "delay_ms" = 50;
 	            	            "enabled" = true;
-	            	            "font_family" = "Iosevka NFM";
-	            	            "font_weight" = 500;
-	            	            "position" = "top";
-	            	            "start" = [
-	            	              "group:g3"
-	            	              "group:g1"
+	            	            "bottom_left" = {
+	            	              "action" = "none";
+	            	              "command" = "";
+	            	            };
+	            	            "bottom_right" = {
+	            	              "action" = "none";
+	            	              "command" = "";
+	            	            };
+	            	          };
+	            	          "notification" = {
+	            	            "border" = true;
+	            	            "keep_dismissed_in_history" = true;
+	            	            "max_visible" = 0;
+	            	            "scale" = 1;
+	            	            "width" = 360;
+	            	            "colorize_icons" = false;
+	            	            "layer" = "overlay";
+	            	            "offset_x" = 20;
+	            	            "offset_y" = 8;
+	            	            "show_actions" = true;
+	            	            "show_app_name" = true;
+	            	            "show_progress_bar" = true;
+	            	            "border_width" = 1;
+	            	            "follow_focused_output" = false;
+	            	            "group_by_app" = true;
+	            	            "monitors" = [];
+	            	            "newest_on_edge" = false;
+	            	            "position" = "top_right";
+	            	            "background_opacity" = 0.9700000286102295;
+	            	            "border_color" = "outline_variant";
+	            	            "collapse_on_dismiss" = true;
+	            	            "enable_daemon" = true;
+	            	            "history_retention_hours" = 0;
+	            	          };
+	            	          "plugin_settings" = {};
+	            	          "plugins" = {
+	            	            "auto_update" = "all";
+	            	            "enabled" = [];
+	            	            "source" = [
+	            	              {
+	            	                "name" = "official";
+	            	                "enabled" = true;
+	            	                "kind" = "git";
+	            	                "location" = "https://github.com/noctalia-dev/official-plugins";
+	            	              }
+	            	              {
+	            	                "location" = "https://github.com/noctalia-dev/community-plugins";
+	            	                "name" = "community";
+	            	                "enabled" = true;
+	            	                "kind" = "git";
+	            	              }
 	            	            ];
-	            	            "capsule_border" = "on_primary_container";
-	            	            "contact_shadow" = false;
-	            	            "radius_bottom_left" = 10;
-	            	            "capsule_group" = [
-	            	              {
-	            	                "members" = [
-	            	                  "color_picker"
-	            	                  "screenshot"
-	            	                  "keyboard_layout"
-	            	                  "notifications"
-	            	                  "clipboard"
-	            	                  "network"
-	            	                  "bluetooth"
-	            	                  "volume"
-	            	                ];
-	            	                "padding" = 6;
-	            	                "widget_spacing" = 5;
-	            	                "accordion" = false;
-	            	                "border" = "primary";
-	            	                "border_width" = 1;
+	            	          };
+	            	          "weather" = {
+	            	            "enabled" = true;
+	            	            "refresh_minutes" = 30;
+	            	            "unit" = "metric";
+	            	            "effects" = true;
+	            	          };
+	            	          "lockscreen" = {
+	            	            "allow_empty_password" = false;
+	            	            "blur_intensity" = 0.5;
+	            	            "blurred_desktop" = false;
+	            	            "tint_color" = "surface";
+	            	            "transition" = [
+	            	              "crt"
+	            	            ];
+	            	            "dnd" = false;
+	            	            "lock_before_suspend" = true;
+	            	            "monitors" = [];
+	            	            "tint_intensity" = 0.30000001192092896;
+	            	            "edge_smoothness" = 0.30000001192092896;
+	            	            "enabled" = true;
+	            	            "grace_period_seconds" = 0;
+	            	            "transition_duration" = 600;
+	            	            "wallpaper" = "";
+	            	            "fingerprint" = true;
+	            	          };
+	            	          "nightlight" = {
+	            	            "force" = false;
+	            	            "temperature_day" = 6500;
+	            	            "temperature_night" = 4000;
+	            	            "enabled" = false;
+	            	          };
+	            	          "audio" = {
+	            	            "enable_sounds" = true;
+	            	            "enable_volume_sounds" = true;
+	            	            "sound_volume" = 0.5;
+	            	            "enable_notification_sounds" = true;
+	            	            "enable_overdrive" = false;
+	            	            "enable_power_sounds" = true;
+	            	            "sound_theme" = "freedesktop";
+	            	            "spectrum_frame_rate" = 60;
+	            	            "application_volume_sinks" = [];
+	            	            "colorize_icons" = false;
+	            	            "enable_screenshot_sounds" = true;
+	            	          };
+	            	          "location" = {
+	            	            "custom_schedule" = false;
+	            	            "sunrise" = "";
+	            	            "sunset" = "";
+	            	            "address" = "";
+	            	            "auto_locate" = false;
+	            	          };
+	            	          "lockscreen_widgets" = {
+	            	            "enabled" = false;
+	            	            "schema_version" = 2;
+	            	            "widget_order" = [
+	            	              "lockscreen-login-box@eDP-1"
+	            	            ];
+	            	            "grid" = {
+	            	              "cell_size" = 16;
+	            	              "major_interval" = 4;
+	            	              "visible" = true;
+	            	            };
+	            	            "widget" = {
+	            	              "lockscreen-login-box@eDP-1" = {
+	            	                "rotation" = 0;
+	            	                "type" = "login_box";
+	            	                "settings" = {
+	            	                  "center_password_text" = false;
+	            	                  "show_keyboard_layout" = true;
+	            	                  "background_radius" = 12;
+	            	                  "input_radius" = 6;
+	            	                  "show_media_controls" = true;
+	            	                  "show_password_reveal" = true;
+	            	                  "background_color" = "surface_container";
+	            	                  "layout" = "regular";
+	            	                  "show_login_button" = true;
+	            	                  "show_media" = true;
+	            	                  "show_session_buttons" = true;
+	            	                  "show_unlock_hint" = true;
+	            	                  "background_opacity" = 0.88;
+	            	                  "input_opacity" = 1;
+	            	                  "show_caps_lock" = true;
+	            	                  "show_weather" = true;
+	            	                };
+	            	                "box_width" = 810;
+	            	                "cx" = 960;
 	            	                "enabled" = true;
-	            	                "id" = "g2";
-	            	                "opacity" = 1;
-	            	                "radius" = 8;
-	            	                "accordion_direction" = "end";
-	            	                "fill" = "surface_container";
+	            	                "box_height" = 196;
+	            	                "cy" = 898;
+	            	                "output" = "eDP-1";
+	            	                "placement_height" = 1080;
+	            	                "placement_width" = 1920;
+	            	              };
+	            	            };
+	            	          };
+	            	          "osd" = {
+	            	            "background_opacity" = 0.9700000286102295;
+	            	            "border_width" = 1;
+	            	            "offset_x" = 20;
+	            	            "kinds" = {
+	            	              "bluetooth" = true;
+	            	              "caffeine" = true;
+	            	              "custom" = true;
+	            	              "media_volume" = true;
+	            	              "wifi" = true;
+	            	              "dnd" = true;
+	            	              "lock_keys" = true;
+	            	              "privacy" = true;
+	            	              "volume_output" = true;
+	            	              "media" = true;
+	            	              "power_profile" = true;
+	            	              "volume" = true;
+	            	              "brightness" = true;
+	            	              "keyboard_backlight" = true;
+	            	              "keyboard_layout" = true;
+	            	              "nightlight" = true;
+	            	              "volume_input" = true;
+	            	            };
+	            	            "offset_y" = 8;
+	            	            "position_vertical" = "top_center";
+	            	            "border" = true;
+	            	            "enabled" = true;
+	            	            "follow_focused_output" = false;
+	            	            "position" = "top_center";
+	            	            "scale" = 1;
+	            	            "border_color" = "outline_variant";
+	            	            "hide_delay_ms" = 1400;
+	            	            "monitors" = [];
+	            	            "orientation" = "horizontal";
+	            	          };
+	            	          "theme" = {
+	            	            "builtin" = "Catppuccin";
+	            	            "community_palette" = "Catppuccin Mocha Mauve-Lavender";
+	            	            "pure_black_dark" = false;
+	            	            "shell_mode" = "follow";
+	            	            "sync_color_scheme" = true;
+	            	            "terminal_colors" = "palette";
+	            	            "templates" = {
+	            	              "enable_builtin_templates" = true;
+	            	              "enable_community_templates" = true;
+	            	              "builtin_ids" = [];
+	            	              "community_ids" = [];
+	            	            };
+	            	            "custom_palette" = "";
+	            	            "mode" = "dark";
+	            	            "source" = "builtin";
+	            	            "wallpaper_scheme" = "m3-content";
+	            	          };
+	            	          "control_center" = {
+	            	            "show_shortcut_labels" = true;
+	            	            "sidebar_section" = "full";
+	            	            "calendar" = {
+	            	              "hide_past_events" = false;
+	            	              "past_events_threshold_minutes" = 30;
+	            	              "show_events_card" = false;
+	            	              "show_events_location" = false;
+	            	              "show_week_numbers" = true;
+	            	            };
+	            	            "media" = {
+	            	              "show_visualizer" = true;
+	            	            };
+	            	            "hidden_tabs" = [];
+	            	            "show_avatar_border" = true;
+	            	            "show_session_button" = true;
+	            	            "sidebar" = "full";
+	            	            "width" = 700;
+	            	            "shortcuts" = [
+	            	              {
+	            	                "type" = "wifi";
 	            	              }
 	            	              {
-	            	                "accordion_direction" = "end";
-	            	                "border" = "primary";
-	            	                "members" = [
-	            	                  "workspaces"
-	            	                  "active_window"
-	            	                ];
-	            	                "padding" = 3;
-	            	                "accordion" = false;
-	            	                "border_width" = 1;
-	            	                "enabled" = true;
-	            	                "fill" = "surface_container";
-	            	                "id" = "g1";
-	            	                "opacity" = 1;
+	            	                "type" = "bluetooth";
 	            	              }
 	            	              {
-	            	                "border" = "on_primary_container";
-	            	                "enabled" = true;
-	            	                "fill" = "surface_container";
-	            	                "members" = [
+	            	                "type" = "caffeine";
+	            	              }
+	            	              {
+	            	                "type" = "nightlight";
+	            	              }
+	            	              {
+	            	                "type" = "notification";
+	            	              }
+	            	              {
+	            	                "type" = "power_profile";
+	            	              }
+	            	            ];
+	            	          };
+	            	          "desktop_widgets" = {
+	            	            "enabled" = false;
+	            	            "schema_version" = 2;
+	            	            "grid" = {
+	            	              "major_interval" = 4;
+	            	              "visible" = true;
+	            	              "cell_size" = 16;
+	            	            };
+	            	          };
+	            	          "hooks" = {
+	            	            "colors_changed" = [];
+	            	            "started" = [];
+	            	            "battery_percentage_changed" = [];
+	            	            "shutting_down" = [];
+	            	            "wallpaper_changed" = [];
+	            	            "wifi_enabled" = [];
+	            	            "battery_charging" = [];
+	            	            "battery_plugged" = [];
+	            	            "logging_out" = [];
+	            	            "rebooting" = [];
+	            	            "session_unlocked" = [];
+	            	            "theme_mode_changed" = [];
+	            	            "bluetooth_enabled" = [];
+	            	            "power_profile_changed" = [];
+	            	            "session_locked" = [];
+	            	            "wifi_disabled" = [];
+	            	            "battery_discharging" = [];
+	            	            "bluetooth_disabled" = [];
+	            	          };
+	            	          "storage" = {
+	            	            "key_file" = "";
+	            	            "key_source" = "secret-service";
+	            	          };
+	            	          "system" = {
+	            	            "monitor" = {
+	            	              "net_rx_critical_threshold" = 50;
+	            	              "gpu_temp_critical_threshold" = 85;
+	            	              "gpu_usage_activity_threshold" = 50;
+	            	              "net_rx_activity_threshold" = 1;
+	            	              "ram_pct_critical_threshold" = 90;
+	            	              "swap_pct_critical_threshold" = 80;
+	            	              "cpu_temp_activity_threshold" = 60;
+	            	              "disk_free_activity_threshold" = 80;
+	            	              "ram_pct_activity_threshold" = 60;
+	            	              "enabled" = true;
+	            	              "gpu_temp_activity_threshold" = 60;
+	            	              "gpu_vram_activity_threshold" = 50;
+	            	              "memory_poll_seconds" = 2;
+	            	              "cpu_temp_critical_threshold" = 85;
+	            	              "cpu_usage_critical_threshold" = 90;
+	            	              "disk_free_critical_threshold" = 95;
+	            	              "disk_used_pct_activity_threshold" = 80;
+	            	              "gpu_usage_critical_threshold" = 95;
+	            	              "disk_free_pct_activity_threshold" = 80;
+	            	              "disk_used_pct_critical_threshold" = 95;
+	            	              "gpu_poll_seconds" = 5;
+	            	              "gpu_vram_critical_threshold" = 90;
+	            	              "disk_poll_seconds" = 10;
+	            	              "disk_used_activity_threshold" = 80;
+	            	              "cpu_freq_activity_threshold" = 2.5;
+	            	              "cpu_freq_critical_threshold" = 4.5;
+	            	              "cpu_temp_sensor_path" = "";
+	            	              "disk_used_critical_threshold" = 95;
+	            	              "cpu_poll_seconds" = 2;
+	            	              "cpu_usage_activity_threshold" = 50;
+	            	              "net_tx_activity_threshold" = 1;
+	            	              "net_tx_critical_threshold" = 50;
+	            	              "network_poll_seconds" = 3;
+	            	              "disk_free_pct_critical_threshold" = 95;
+	            	              "swap_pct_activity_threshold" = 20;
+	            	            };
+	            	          };
+	            	          "battery" = {
+	            	            "warning_threshold" = 10;
+	            	          };
+	            	          "idle" = {
+	            	            "behavior_order" = [
+	            	              "lock"
+	            	              "screen-off"
+	            	              "lock-and-suspend"
+	            	            ];
+	            	            "pre_action_fade_seconds" = 2;
+	            	            "behavior" = {
+	            	              "lock-and-suspend" = {
+	            	                "action" = "lock_and_suspend";
+	            	                "command" = "";
+	            	                "enabled" = false;
+	            	                "locked_timeout" = 0;
+	            	                "resume_command" = "";
+	            	                "timeout" = 900;
+	            	              };
+	            	              "screen-off" = {
+	            	                "timeout" = 660;
+	            	                "action" = "screen_off";
+	            	                "command" = "";
+	            	                "enabled" = false;
+	            	                "locked_timeout" = 0;
+	            	                "resume_command" = "";
+	            	              };
+	            	              "lock" = {
+	            	                "locked_timeout" = 0;
+	            	                "resume_command" = "";
+	            	                "timeout" = 600;
+	            	                "action" = "lock";
+	            	                "command" = "";
+	            	                "enabled" = false;
+	            	              };
+	            	            };
+	            	          };
+	            	          "keybinds" = {
+	            	            "right" = [
+	            	              "Right"
+	            	            ];
+	            	            "select_all" = [
+	            	              "Ctrl+a"
+	            	            ];
+	            	            "tab_next" = [
+	            	              "Tab"
+	            	            ];
+	            	            "up" = [
+	            	              "Up"
+	            	            ];
+	            	            "validate" = [
+	            	              "Return"
+	            	              "KP_Enter"
+	            	              "space"
+	            	            ];
+	            	            "cancel" = [
+	            	              "Escape"
+	            	            ];
+	            	            "category_next" = [
+	            	              "Ctrl+Tab"
+	            	            ];
+	            	            "copy" = [
+	            	              "Ctrl+c"
+	            	            ];
+	            	            "down" = [
+	            	              "Down"
+	            	            ];
+	            	            "save" = [
+	            	              "Ctrl+s"
+	            	            ];
+	            	            "tab_previous" = [
+	            	              "Shift+ISO_Left_Tab"
+	            	            ];
+	            	            "category_previous" = [
+	            	              "Ctrl+Shift+ISO_Left_Tab"
+	            	            ];
+	            	            "delete" = [
+	            	              "Delete"
+	            	            ];
+	            	            "left" = [
+	            	              "Left"
+	            	            ];
+	            	          };
+	            	          "shell" = {
+	            	            "screenshot" = {
+	            	              "remember_last_region" = false;
+	            	              "show_cursor" = false;
+	            	              "show_region_dimensions" = true;
+	            	              "show_region_hint" = true;
+	            	              "region_dim_opacity" = 0.6499999761581421;
+	            	              "confirm_region" = false;
+	            	              "copy_to_clipboard" = true;
+	            	              "directory" = "";
+	            	              "filename_pattern" = "";
+	            	              "skip_annotate_on_copy_save" = false;
+	            	              "append_mode_suffix" = true;
+	            	              "quality" = 90;
+	            	              "pipe_command" = "";
+	            	              "pipe_to_command" = false;
+	            	              "annotate" = false;
+	            	              "delete_clears_clipboard" = true;
+	            	              "format" = "png";
+	            	              "freeze_screen" = true;
+	            	              "region_modifier" = "none";
+	            	              "save_to_file" = true;
+	            	              "region_border_width" = 2;
+	            	            };
+	            	            "app_icon_source" = "desktop";
+	            	            "clipboard_history_max_entries" = 100;
+	            	            "clipboard_keep_from_closed_apps" = true;
+	            	            "corner_radius_scale" = 1;
+	            	            "external_ip_enabled" = false;
+	            	            "niri_overview_close_on_launch_enabled" = false;
+	            	            "telemetry_enabled" = false;
+	            	            "umbriel_audio_provider_enabled" = false;
+	            	            "clipboard_auto_paste" = "auto";
+	            	            "clipboard_image_action_command" = "";
+	            	            "disable_mipmaps" = false;
+	            	            "popup_borders" = true;
+	            	            "show_location" = true;
+	            	            "umbriel_overview_type_to_launch_enabled" = false;
+	            	            "shadow" = {
+	            	              "alpha" = 0.550000011920929;
+	            	              "direction" = "down";
+	            	            };
+	            	            "window_switcher" = {
+	            	              "show_app_icon" = true;
+	            	              "show_caption" = true;
+	            	              "show_count" = true;
+	            	              "style" = "compact";
+	            	              "colorize_icons" = true;
+	            	              "current_workspace_only" = false;
+	            	              "mru" = true;
+	            	              "show_all_outputs" = true;
+	            	            };
+	            	            "date_format" = "%x, %A";
+	            	            "password_style" = "default";
+	            	            "time_format" = "{:%H:%M}";
+	            	            "umbriel_overview_close_on_launch_enabled" = false;
+	            	            "keyboard_layout" = {};
+	            	            "mpris" = {
+	            	              "blacklist" = [];
+	            	            };
+	            	            "session" = {
+	            	              "actions" = [
+	            	                {
+	            	                  "countdown_seconds" = 0;
+	            	                  "enabled" = true;
+	            	                  "action" = "lock";
+	            	                  "command" = "";
+	            	                  "glyph" = "";
+	            	                  "label" = "";
+	            	                  "lockscreen_shortcut" = "";
+	            	                  "shortcut" = "1";
+	            	                  "variant" = "default";
+	            	                }
+	            	                {
+	            	                  "action" = "shutdown";
+	            	                  "countdown_seconds" = 0;
+	            	                  "enabled" = true;
+	            	                  "label" = "";
+	            	                  "lockscreen_shortcut" = "";
+	            	                  "shortcut" = "5";
+	            	                  "command" = "";
+	            	                  "glyph" = "";
+	            	                  "variant" = "destructive";
+	            	                }
+	            	                {
+	            	                  "shortcut" = "2";
+	            	                  "variant" = "default";
+	            	                  "countdown_seconds" = 0;
+	            	                  "glyph" = "";
+	            	                  "label" = "";
+	            	                  "action" = "logout";
+	            	                  "command" = "";
+	            	                  "enabled" = true;
+	            	                  "lockscreen_shortcut" = "";
+	            	                }
+	            	                {
+	            	                  "action" = "reboot";
+	            	                  "countdown_seconds" = 0;
+	            	                  "enabled" = true;
+	            	                  "glyph" = "";
+	            	                  "label" = "";
+	            	                  "lockscreen_shortcut" = "";
+	            	                  "shortcut" = "4";
+	            	                  "command" = "";
+	            	                  "variant" = "default";
+	            	                }
+	            	              ];
+	            	              "grid" = true;
+	            	              "grid_columns" = 2;
+	            	              "show_shortcuts" = false;
+	            	              "power" = {};
+	            	            };
+	            	            "button_borders" = true;
+	            	            "circular_avatar" = true;
+	            	            "font_family" = "Iosevka NFM";
+	            	            "polkit_agent" = false;
+	            	            "polkit_colorize_icons" = false;
+	            	            "readline_shortcuts" = false;
+	            	            "settings_window_translucent" = true;
+	            	            "show_close_buttons" = true;
+	            	            "launch_apps_as_systemd_services" = false;
+	            	            "niri_overview_type_to_launch_enabled" = false;
+	            	            "offline_mode" = false;
+	            	            "setup_wizard_enabled" = true;
+	            	            "greeter_sync" = {
+	            	              "auto_sync" = false;
+	            	            };
+	            	            "launcher" = {
+	            	              "dmenu" = {};
+	            	              "app_grid" = true;
+	            	              "categories" = true;
+	            	              "category_icons_only" = true;
+	            	              "provider_prefix" = "/";
+	            	              "panels" = {
+	            	                "ignored" = [
+	            	                  "polkit"
+	            	                  "setup-wizard"
+	            	                  "test"
 	            	                  "launcher"
 	            	                ];
-	            	                "opacity" = 1;
-	            	                "padding" = 3;
-	            	                "radius" = 8;
-	            	                "accordion" = false;
-	            	                "accordion_direction" = "end";
-	            	                "border_width" = 1;
-	            	                "id" = "g3";
-	            	              }
-	            	            ];
-	            	            "background_opacity" = 0.7999999523162842;
-	            	            "concave_edge_corners" = true;
-	            	            "end" = [
-	            	              "tray"
-	            	              "group:g2"
-	            	              "session"
-	            	            ];
-	            	            "radius" = 10;
-	            	            "reserve_space" = true;
-	            	            "show_tooltip" = true;
-	            	            "widget_spacing" = 5;
-	            	            "layer" = "top";
-	            	            "margin_ends" = 0;
-	            	            "padding" = 7;
-	            	            "radius_bottom_right" = 10;
-	            	            "radius_top_left" = 0;
-	            	            "scale" = 1;
-	            	            "shadow" = false;
-	            	            "auto_hide" = false;
-	            	            "capsule_padding" = 3;
-	            	            "center" = [
-	            	              "clock"
-	            	            ];
-	            	          };
-	            	        };
-	            	        "desktop_widgets" = {
-	            	          "enabled" = false;
-	            	          "schema_version" = 2;
-	            	          "grid" = {
-	            	            "major_interval" = 4;
-	            	            "visible" = true;
-	            	            "cell_size" = 16;
-	            	          };
-	            	        };
-	            	        "storage" = {
-	            	          "key_source" = "secret-service";
-	            	          "key_file" = "";
-	            	        };
-	            	        "system" = {
-	            	          "monitor" = {
-	            	            "disk_poll_seconds" = 10;
-	            	            "disk_used_pct_activity_threshold" = 80;
-	            	            "disk_used_pct_critical_threshold" = 95;
-	            	            "ram_pct_activity_threshold" = 60;
-	            	            "swap_pct_critical_threshold" = 80;
-	            	            "cpu_freq_activity_threshold" = 2.5;
-	            	            "cpu_freq_critical_threshold" = 4.5;
-	            	            "disk_used_critical_threshold" = 95;
-	            	            "gpu_poll_seconds" = 5;
-	            	            "cpu_poll_seconds" = 2;
-	            	            "gpu_vram_critical_threshold" = 90;
-	            	            "cpu_temp_critical_threshold" = 85;
-	            	            "memory_poll_seconds" = 2;
-	            	            "net_rx_activity_threshold" = 1;
-	            	            "gpu_usage_critical_threshold" = 95;
-	            	            "cpu_temp_activity_threshold" = 60;
-	            	            "cpu_usage_activity_threshold" = 50;
-	            	            "disk_free_activity_threshold" = 80;
-	            	            "disk_free_critical_threshold" = 95;
-	            	            "gpu_usage_activity_threshold" = 50;
-	            	            "net_tx_critical_threshold" = 50;
-	            	            "swap_pct_activity_threshold" = 20;
-	            	            "cpu_usage_critical_threshold" = 90;
-	            	            "disk_used_activity_threshold" = 80;
-	            	            "enabled" = true;
-	            	            "gpu_temp_activity_threshold" = 60;
-	            	            "ram_pct_critical_threshold" = 90;
-	            	            "cpu_temp_sensor_path" = "";
-	            	            "disk_free_pct_critical_threshold" = 95;
-	            	            "gpu_vram_activity_threshold" = 50;
-	            	            "net_tx_activity_threshold" = 1;
-	            	            "disk_free_pct_activity_threshold" = 80;
-	            	            "gpu_temp_critical_threshold" = 85;
-	            	            "net_rx_critical_threshold" = 50;
-	            	            "network_poll_seconds" = 3;
-	            	          };
-	            	        };
-	            	        "widget" = {
-	            	          "lock_keys" = {
-	            	            "display" = "short";
-	            	            "hide_when_off" = false;
-	            	            "show_caps_lock" = true;
-	            	            "show_num_lock" = true;
-	            	            "show_scroll_lock" = false;
-	            	            "type" = "lock_keys";
-	            	          };
-	            	          "network_rx" = {
-	            	            "stat" = "net_rx";
-	            	            "type" = "sysmon";
-	            	          };
-	            	          "spacer" = {
-	            	            "interactive" = false;
-	            	            "type" = "spacer";
-	            	          };
-	            	          "temp" = {
-	            	            "stat" = "cpu_temp";
-	            	            "type" = "sysmon";
-	            	          };
-	            	          "active_window" = {
-	            	            "max_length" = 800;
-	            	            "min_length" = 0;
-	            	            "show_empty_label" = true;
-	            	            "title_scroll" = "none";
-	            	            "type" = "active_window";
-	            	            "display" = "text_only";
-	            	            "empty_label" = "Noctalia Shell";
-	            	            "icon_size" = 16;
-	            	          };
-	            	          "output_volume" = {
-	            	            "device" = "output";
-	            	            "type" = "volume";
-	            	          };
-	            	          "ram" = {
-	            	            "stat" = "ram_used";
-	            	            "type" = "sysmon";
-	            	          };
-	            	          "date" = {
-	            	            "format" = "{:%a %d %b}";
-	            	            "type" = "clock";
-	            	          };
-	            	          "input_volume" = {
-	            	            "device" = "input";
-	            	            "type" = "volume";
-	            	          };
-	            	          "workspaces" = {
-	            	            "focused_color" = "secondary";
-	            	            "occupied_color" = "primary";
-	            	            "show_glyph" = false;
-	            	            "style" = "focus_hint";
-	            	            "type" = "workspaces";
-	            	            "capsule_border_width" = 2;
-	            	            "capsule_padding" = 0;
-	            	            "empty_color" = "primary";
-	            	          };
-	            	          "cpu" = {
-	            	            "stat" = "cpu_usage";
-	            	            "type" = "sysmon";
-	            	          };
-	            	          "keyboard_layout" = {
-	            	            "hide_when_single_layout" = false;
-	            	            "type" = "keyboard_layout";
-	            	          };
-	            	          "media" = {
-	            	            "min_length" = 0;
-	            	            "rotate_album_art" = true;
-	            	            "title_scroll" = "none";
-	            	            "type" = "media";
-	            	            "art_size" = 16;
-	            	            "circular_album_art" = true;
-	            	            "max_length" = 800;
-	            	          };
-	            	          "network" = {
-	            	            "show_label" = false;
-	            	            "type" = "network";
-	            	          };
-	            	          "network_tx" = {
-	            	            "stat" = "net_tx";
-	            	            "type" = "sysmon";
-	            	          };
-	            	          "session" = {
-	            	            "capsule_border" = "on_primary";
-	            	            "capsule_fill" = "on_error_container";
-	            	            "color" = "on_primary";
-	            	            "icon_color" = "on_primary";
-	            	            "type" = "session";
-	            	          };
-	            	          "clock" = {
-	            	            "capsule_radius" = "auto";
-	            	            "format" = "{:%b %d, %H:%M}";
-	            	            "type" = "clock";
-	            	            "vertical_format" = "{:%H%n%M}";
-	            	          };
-	            	          "launcher" = {
-	            	            "glyph" = "grid-dots";
-	            	            "type" = "launcher";
-	            	          };
-	            	        };
-	            	        "audio" = {
-	            	          "application_volume_sinks" = [];
-	            	          "enable_overdrive" = false;
-	            	          "enable_sounds" = true;
-	            	          "sound_theme" = "freedesktop";
-	            	          "sound_volume" = 0.5;
-	            	          "spectrum_frame_rate" = 60;
-	            	          "colorize_icons" = false;
-	            	          "enable_notification_sounds" = true;
-	            	          "enable_power_sounds" = true;
-	            	          "enable_screenshot_sounds" = true;
-	            	          "enable_volume_sounds" = true;
-	            	        };
-	            	        "idle" = {
-	            	          "behavior" = {
-	            	            "lock" = {
-	            	              "resume_command" = "";
-	            	              "timeout" = 600;
-	            	              "action" = "lock";
-	            	              "command" = "";
-	            	              "enabled" = false;
-	            	              "locked_timeout" = 0;
+	            	              };
+	            	              "auto_paste" = "auto";
+	            	              "colorize_icons" = false;
+	            	              "compact" = false;
+	            	              "show_app_origin_indicator" = true;
+	            	              "track_usage" = false;
+	            	              "fetch_exchange_rates" = true;
+	            	              "search_position" = "top";
+	            	              "show_app_actions" = false;
+	            	              "show_icons" = true;
+	            	              "show_settings_button" = true;
+	            	              "width" = 560;
+	            	              "default_view" = "all";
+	            	              "ignore_mouse" = false;
+	            	              "layout" = "full";
+	            	              "pinned" = [];
+	            	              "show_navigation_labels" = true;
+	            	              "show_session_button" = true;
+	            	              "sort_by_usage" = false;
 	            	            };
-	            	            "lock-and-suspend" = {
-	            	              "action" = "lock_and_suspend";
-	            	              "command" = "";
-	            	              "enabled" = false;
-	            	              "locked_timeout" = 0;
-	            	              "resume_command" = "";
-	            	              "timeout" = 900;
+	            	            "clipboard_confirm_clear_history" = true;
+	            	            "screen_time_enabled" = false;
+	            	            "settings_expand_all_groups" = false;
+	            	            "shared_gl_context" = true;
+	            	            "animation" = {
+	            	              "enabled" = true;
+	            	              "speed" = 1;
 	            	            };
-	            	            "screen-off" = {
-	            	              "timeout" = 660;
-	            	              "action" = "screen_off";
-	            	              "command" = "";
-	            	              "enabled" = false;
-	            	              "locked_timeout" = 0;
-	            	              "resume_command" = "";
+	            	            "avatar_path" = "";
+	            	            "card_borders" = true;
+	            	            "input_borders" = true;
+	            	            "launch_apps_custom_command" = "";
+	            	            "screen_time_colorize_icons" = false;
+	            	            "settings_show_advanced" = true;
+	            	            "panel" = {
+	            	              "border_width" = 0;
+	            	              "borders" = true;
+	            	              "clipboard_position" = "center";
+	            	              "control_center_placement" = "floating";
+	            	              "floating_offset" = 8;
+	            	              "control_center_position" = "auto";
+	            	              "launcher_placement" = "floating";
+	            	              "open_near_click_launcher" = false;
+	            	              "open_near_click_session" = true;
+	            	              "polkit_position" = "center";
+	            	              "session_position" = "auto";
+	            	              "shadow" = true;
+	            	              "wallpaper_placement" = "attached";
+	            	              "border_color" = "outline_variant";
+	            	              "clipboard_placement" = "floating";
+	            	              "floating_layer" = "overlay";
+	            	              "open_near_click_wallpaper" = false;
+	            	              "transparency_mode" = "soft";
+	            	              "wallpaper_position" = "auto";
+	            	              "list_item_background" = false;
+	            	              "polkit_placement" = "floating";
+	            	              "session_placement" = "floating";
+	            	              "wallpaper_show_names" = true;
+	            	              "launcher_position" = "auto";
+	            	              "open_near_click_clipboard" = false;
+	            	              "open_near_click_control_center" = false;
 	            	            };
-	            	          };
-	            	          "behavior_order" = [
-	            	            "lock"
-	            	            "screen-off"
-	            	            "lock-and-suspend"
-	            	          ];
-	            	          "pre_action_fade_seconds" = 2;
-	            	        };
-	            	        "lockscreen_widgets" = {
-	            	          "enabled" = false;
-	            	          "schema_version" = 2;
-	            	          "widget_order" = [
-	            	            "lockscreen-login-box@eDP-1"
-	            	          ];
-	            	          "grid" = {
-	            	            "visible" = true;
-	            	            "cell_size" = 16;
-	            	            "major_interval" = 4;
+	            	            "screen_corners" = {
+	            	              "enabled" = false;
+	            	              "size" = 1;
+	            	            };
+	            	            "clipboard_enabled" = true;
+	            	            "popup_shadows" = true;
+	            	            "privacy" = {
+	            	              "cam_filter_regex" = "";
+	            	              "mic_filter_regex" = "";
+	            	              "screen_filter_regex" = "";
+	            	            };
 	            	          };
 	            	          "widget" = {
-	            	            "lockscreen-login-box@eDP-1" = {
-	            	              "output" = "eDP-1";
-	            	              "placement_width" = 1920;
-	            	              "rotation" = 0;
-	            	              "box_height" = 196;
-	            	              "cx" = 960;
-	            	              "cy" = 898;
-	            	              "placement_height" = 1080;
-	            	              "type" = "login_box";
-	            	              "settings" = {
-	            	                "background_radius" = 12;
-	            	                "input_opacity" = 1;
-	            	                "input_radius" = 6;
-	            	                "layout" = "regular";
-	            	                "show_caps_lock" = true;
-	            	                "show_session_buttons" = true;
-	            	                "show_weather" = true;
-	            	                "center_password_text" = false;
-	            	                "show_media_controls" = true;
-	            	                "show_password_reveal" = true;
-	            	                "show_unlock_hint" = true;
-	            	                "show_keyboard_layout" = true;
-	            	                "show_login_button" = true;
-	            	                "show_media" = true;
-	            	                "background_color" = "surface_container";
-	            	                "background_opacity" = 0.88;
-	            	              };
-	            	              "box_width" = 810;
-	            	              "enabled" = true;
+	            	            "session" = {
+	            	              "color" = "on_primary";
+	            	              "icon_color" = "on_primary";
+	            	              "type" = "session";
+	            	              "capsule_border" = "on_primary";
+	            	              "capsule_fill" = "on_error_container";
+	            	            };
+	            	            "workspaces" = {
+	            	              "capsule_padding" = 0;
+	            	              "empty_color" = "primary";
+	            	              "focused_color" = "secondary";
+	            	              "occupied_color" = "primary";
+	            	              "style" = "focus_hint";
+	            	              "type" = "workspaces";
+	            	              "capsule_border_width" = 2;
+	            	              "capsule_radius" = "auto";
+	            	              "show_glyph" = false;
+	            	            };
+	            	            "keyboard_layout" = {
+	            	              "hide_when_single_layout" = false;
+	            	              "type" = "keyboard_layout";
+	            	            };
+	            	            "media" = {
+	            	              "art_size" = 16;
+	            	              "circular_album_art" = true;
+	            	              "max_length" = 800;
+	            	              "min_length" = 0;
+	            	              "rotate_album_art" = true;
+	            	              "title_scroll" = "none";
+	            	              "type" = "media";
+	            	            };
+	            	            "output_volume" = {
+	            	              "device" = "output";
+	            	              "type" = "volume";
+	            	            };
+	            	            "spacer" = {
+	            	              "interactive" = false;
+	            	              "type" = "spacer";
+	            	            };
+	            	            "temp" = {
+	            	              "stat" = "cpu_temp";
+	            	              "type" = "sysmon";
+	            	            };
+	            	            "clock" = {
+	            	              "format" = "{:%b %d, %H:%M}";
+	            	              "type" = "clock";
+	            	              "vertical_format" = "{:%H%n%M}";
+	            	              "capsule_radius" = "auto";
+	            	            };
+	            	            "cpu" = {
+	            	              "stat" = "cpu_usage";
+	            	              "type" = "sysmon";
+	            	            };
+	            	            "input_volume" = {
+	            	              "device" = "input";
+	            	              "type" = "volume";
+	            	            };
+	            	            "launcher" = {
+	            	              "glyph" = "grid-dots";
+	            	              "type" = "launcher";
+	            	            };
+	            	            "network_rx" = {
+	            	              "stat" = "net_rx";
+	            	              "type" = "sysmon";
+	            	            };
+	            	            "network_tx" = {
+	            	              "type" = "sysmon";
+	            	              "stat" = "net_tx";
+	            	            };
+	            	            "active_window" = {
+	            	              "type" = "active_window";
+	            	              "display" = "text_only";
+	            	              "empty_label" = "Noctalia Shell";
+	            	              "icon_size" = 16;
+	            	              "max_length" = 800;
+	            	              "min_length" = 0;
+	            	              "show_empty_label" = true;
+	            	              "title_scroll" = "none";
+	            	            };
+	            	            "date" = {
+	            	              "format" = "{:%a %d %b}";
+	            	              "type" = "clock";
+	            	            };
+	            	            "ram" = {
+	            	              "stat" = "ram_used";
+	            	              "type" = "sysmon";
+	            	            };
+	            	            "lock_keys" = {
+	            	              "type" = "lock_keys";
+	            	              "display" = "short";
+	            	              "hide_when_off" = false;
+	            	              "show_caps_lock" = true;
+	            	              "show_num_lock" = true;
+	            	              "show_scroll_lock" = false;
+	            	            };
+	            	            "network" = {
+	            	              "show_label" = false;
+	            	              "type" = "network";
 	            	            };
 	            	          };
-	            	        };
-	            	        "accessibility" = {
-	            	          "font_scale" = 1;
-	            	          "high_contrast" = false;
-	            	          "ui_scale" = 1;
-	            	        };
-	            	        "battery" = {
-	            	          "warning_threshold" = 10;
-	            	        };
-	            	        "hot_corners" = {
-	            	          "top_left" = {
-	            	            "action" = "launcher";
-	            	            "command" = "";
-	            	          };
-	            	          "top_right" = {
-	            	            "action" = "none";
-	            	            "command" = "";
-	            	          };
-	            	          "delay_ms" = 50;
-	            	          "enabled" = true;
-	            	          "bottom_left" = {
-	            	            "action" = "none";
-	            	            "command" = "";
-	            	          };
-	            	          "bottom_right" = {
-	            	            "action" = "none";
-	            	            "command" = "";
-	            	          };
-	            	        };
-	            	        "osd" = {
-	            	          "border" = true;
-	            	          "background_opacity" = 0.9700000286102295;
-	            	          "border_width" = 1;
-	            	          "follow_focused_output" = false;
-	            	          "monitors" = [];
-	            	          "offset_x" = 20;
-	            	          "offset_y" = 8;
-	            	          "position_vertical" = "top_center";
-	            	          "scale" = 1;
-	            	          "enabled" = true;
-	            	          "orientation" = "horizontal";
-	            	          "kinds" = {
-	            	            "keyboard_backlight" = true;
-	            	            "lock_keys" = true;
-	            	            "media_volume" = true;
-	            	            "power_profile" = true;
-	            	            "volume" = true;
-	            	            "volume_input" = true;
-	            	            "caffeine" = true;
-	            	            "dnd" = true;
-	            	            "volume_output" = true;
-	            	            "privacy" = true;
-	            	            "bluetooth" = true;
-	            	            "brightness" = true;
-	            	            "custom" = true;
-	            	            "keyboard_layout" = true;
-	            	            "media" = true;
-	            	            "nightlight" = true;
-	            	            "wifi" = true;
-	            	          };
-	            	          "border_color" = "outline_variant";
-	            	          "hide_delay_ms" = 1400;
-	            	          "position" = "top_center";
-	            	        };
-	            	        "backdrop" = {
-	            	          "blur_intensity" = 0.5;
-	            	          "enabled" = false;
-	            	          "tint_intensity" = 0.30000001192092896;
-	            	        };
-	            	        "theme" = {
-	            	          "builtin" = "Catppuccin";
-	            	          "community_palette" = "Catppuccin Mocha Mauve-Lavender";
-	            	          "custom_palette" = "";
-	            	          "shell_mode" = "follow";
-	            	          "wallpaper_scheme" = "m3-content";
-	            	          "templates" = {
-	            	            "enable_builtin_templates" = true;
-	            	            "enable_community_templates" = true;
-	            	            "builtin_ids" = [];
-	            	            "community_ids" = [];
-	            	          };
-	            	          "mode" = "dark";
-	            	          "pure_black_dark" = false;
-	            	          "source" = "builtin";
-	            	          "sync_color_scheme" = true;
-	            	          "terminal_colors" = "palette";
-	            	        };
-	            	        "dock" = {
-	            	          "radius_top_left" = 16;
-	            	          "active_monitor_only" = false;
-	            	          "concave_edge_corners" = false;
-	            	          "icon_saturation" = 1;
-	            	          "item_spacing" = 6;
-	            	          "launcher_position" = "none";
-	            	          "margin_edge" = 0;
-	            	          "position" = "bottom";
-	            	          "reserve_space" = true;
-	            	          "active_scale" = 1;
-	            	          "enabled" = false;
-	            	          "launcher_custom_image" = "";
-	            	          "launcher_icon" = "grid-dots";
-	            	          "magnification" = true;
-	            	          "active_opacity" = 1;
-	            	          "border" = "outline_variant";
-	            	          "cross_axis_padding" = 8;
-	            	          "radius_top_right" = 16;
-	            	          "shadow" = true;
-	            	          "show_instance_count" = true;
-	            	          "show_running" = true;
-	            	          "radius" = 16;
-	            	          "auto_hide" = false;
-	            	          "auto_hide_reveal_delay_ms" = 250;
-	            	          "inactive_opacity" = 0.8500000238418579;
-	            	          "smart_auto_hide" = false;
-	            	          "icon_size" = 48;
-	            	          "launcher_custom_image_colorize" = false;
-	            	          "radius_bottom_left" = 16;
-	            	          "border_width" = 0;
-	            	          "colorize_icons" = false;
-	            	          "inactive_scale" = 0.8500000238418579;
-	            	          "main_axis_padding" = 16;
-	            	          "radius_bottom_right" = 16;
-	            	          "show_dots" = false;
-	            	          "background_opacity" = 0.8799999952316284;
-	            	          "compositor_blur" = false;
-	            	          "icon_shadow" = false;
-	            	          "layer" = "top";
-	            	          "magnification_scale" = 1.4500000476837158;
-	            	          "margin_ends" = 0;
-	            	          "pinned" = [
-	            	            "kitty"
-	            	            "librewolf"
-	            	          ];
-	            	        };
-	            	        "lockscreen" = {
-	            	          "wallpaper" = "";
-	            	          "fingerprint" = true;
-	            	          "tint_color" = "surface";
-	            	          "allow_empty_password" = false;
-	            	          "blur_intensity" = 0.5;
-	            	          "blurred_desktop" = false;
-	            	          "enabled" = true;
-	            	          "lock_before_suspend" = true;
-	            	          "monitors" = [];
-	            	          "tint_intensity" = 0.30000001192092896;
-	            	          "dnd" = false;
-	            	          "edge_smoothness" = 0.30000001192092896;
-	            	          "transition_duration" = 600;
-	            	          "grace_period_seconds" = 0;
-	            	          "transition" = [
-	            	            "crt"
-	            	          ];
-	            	        };
-	            	        "plugins" = {
-	            	          "auto_update" = "all";
-	            	          "enabled" = [];
-	            	          "source" = [
-	            	            {
-	            	              "enabled" = true;
-	            	              "kind" = "git";
-	            	              "location" = "https://github.com/noctalia-dev/official-plugins";
-	            	              "name" = "official";
-	            	            }
-	            	            {
-	            	              "name" = "community";
-	            	              "enabled" = true;
-	            	              "kind" = "git";
-	            	              "location" = "https://github.com/noctalia-dev/community-plugins";
-	            	            }
-	            	          ];
-	            	        };
-	            	        "shell" = {
-	            	          "telemetry_enabled" = false;
-	            	          "session" = {
-	            	            "actions" = [
-	            	              {
-	            	                "lockscreen_shortcut" = "";
-	            	                "command" = "";
-	            	                "countdown_seconds" = 0;
-	            	                "enabled" = true;
-	            	                "glyph" = "";
-	            	                "shortcut" = "1";
-	            	                "variant" = "default";
-	            	                "action" = "lock";
-	            	                "label" = "";
-	            	              }
-	            	              {
-	            	                "countdown_seconds" = 0;
-	            	                "label" = "";
-	            	                "enabled" = true;
-	            	                "glyph" = "";
-	            	                "lockscreen_shortcut" = "";
-	            	                "shortcut" = "5";
-	            	                "variant" = "destructive";
-	            	                "action" = "shutdown";
-	            	                "command" = "";
-	            	              }
-	            	              {
-	            	                "countdown_seconds" = 0;
-	            	                "enabled" = true;
-	            	                "glyph" = "";
-	            	                "lockscreen_shortcut" = "";
-	            	                "shortcut" = "2";
-	            	                "action" = "logout";
-	            	                "label" = "";
-	            	                "variant" = "default";
-	            	                "command" = "";
-	            	              }
-	            	              {
-	            	                "countdown_seconds" = 0;
-	            	                "enabled" = true;
-	            	                "command" = "";
-	            	                "glyph" = "";
-	            	                "label" = "";
-	            	                "lockscreen_shortcut" = "";
-	            	                "shortcut" = "4";
-	            	                "variant" = "default";
-	            	                "action" = "reboot";
-	            	              }
-	            	            ];
-	            	            "grid" = true;
-	            	            "grid_columns" = 2;
-	            	            "show_shortcuts" = false;
-	            	            "power" = {};
-	            	          };
-	            	          "shadow" = {
-	            	            "alpha" = 0.550000011920929;
-	            	            "direction" = "down";
-	            	          };
-	            	          "circular_avatar" = true;
-	            	          "niri_overview_type_to_launch_enabled" = false;
-	            	          "popup_borders" = true;
-	            	          "readline_shortcuts" = false;
-	            	          "settings_expand_all_groups" = false;
-	            	          "show_location" = true;
-	            	          "umbriel_audio_provider_enabled" = false;
-	            	          "privacy" = {
-	            	            "cam_filter_regex" = "";
-	            	            "mic_filter_regex" = "";
-	            	            "screen_filter_regex" = "";
-	            	          };
-	            	          "card_borders" = true;
-	            	          "external_ip_enabled" = false;
-	            	          "offline_mode" = false;
-	            	          "screen_time_colorize_icons" = false;
-	            	          "screenshot" = {
-	            	            "annotate" = false;
-	            	            "confirm_region" = false;
-	            	            "format" = "png";
-	            	            "pipe_command" = "";
-	            	            "show_cursor" = false;
-	            	            "show_region_dimensions" = true;
-	            	            "delete_clears_clipboard" = true;
-	            	            "region_border_width" = 2;
-	            	            "region_dim_opacity" = 0.6499999761581421;
-	            	            "show_region_hint" = true;
-	            	            "skip_annotate_on_copy_save" = false;
-	            	            "append_mode_suffix" = true;
-	            	            "filename_pattern" = "";
-	            	            "quality" = 90;
-	            	            "region_modifier" = "none";
-	            	            "remember_last_region" = false;
-	            	            "save_to_file" = true;
-	            	            "copy_to_clipboard" = true;
-	            	            "directory" = "";
-	            	            "freeze_screen" = true;
-	            	            "pipe_to_command" = false;
-	            	          };
-	            	          "app_icon_source" = "desktop";
-	            	          "font_family" = "Iosevka NFM";
-	            	          "launch_apps_as_systemd_services" = false;
-	            	          "launch_apps_custom_command" = "";
-	            	          "greeter_sync" = {
-	            	            "auto_sync" = false;
-	            	          };
-	            	          "keyboard_layout" = {};
-	            	          "screen_corners" = {
-	            	            "size" = 1;
+	            	          "backdrop" = {
+	            	            "tint_intensity" = 0.30000001192092896;
+	            	            "blur_intensity" = 0.5;
 	            	            "enabled" = false;
 	            	          };
-	            	          "clipboard_auto_paste" = "auto";
-	            	          "corner_radius_scale" = 1;
-	            	          "popup_shadows" = true;
-	            	          "screen_time_enabled" = false;
-	            	          "settings_show_advanced" = true;
-	            	          "avatar_path" = "";
-	            	          "clipboard_history_max_entries" = 100;
-	            	          "date_format" = "%x, %A";
-	            	          "niri_overview_close_on_launch_enabled" = false;
-	            	          "password_style" = "default";
-	            	          "launcher" = {
-	            	            "provider_prefix" = "/";
-	            	            "show_icons" = true;
-	            	            "search_position" = "top";
-	            	            "show_app_origin_indicator" = true;
-	            	            "panels" = {
-	            	              "ignored" = [
-	            	                "polkit"
-	            	                "setup-wizard"
-	            	                "test"
-	            	                "launcher"
+	            	          "bar" = {
+	            	            "order" = [
+	            	              "default"
+	            	            ];
+	            	            "default" = {
+	            	              "shadow" = false;
+	            	              "show_tooltip" = true;
+	            	              "thickness" = 30;
+	            	              "auto_hide_reserve_space" = true;
+	            	              "enabled" = true;
+	            	              "font_weight" = 500;
+	            	              "radius_bottom_left" = 10;
+	            	              "reserve_space" = true;
+	            	              "dead_zone" = {
+	            	                "click_through" = false;
+	            	              };
+	            	              "auto_hide" = false;
+	            	              "capsule_radius" = 8;
+	            	              "color" = "primary";
+	            	              "compositor_blur" = true;
+	            	              "margin_ends" = 0;
+	            	              "padding" = 7;
+	            	              "radius" = 10;
+	            	              "capsule_thickness" = 0.6700000166893005;
+	            	              "contact_shadow" = false;
+	            	              "font_scale" = 1;
+	            	              "position" = "top";
+	            	              "radius_top_right" = 0;
+	            	              "widget_spacing" = 5;
+	            	              "capsule_opacity" = 1;
+	            	              "center" = [
+	            	                "clock"
 	            	              ];
+	            	              "concave_edge_corners" = true;
+	            	              "font_family" = "Iosevka NFM";
+	            	              "start" = [
+	            	                "group:g3"
+	            	                "group:g1"
+	            	              ];
+	            	              "auto_hide_delay_ms" = 0;
+	            	              "capsule_border_width" = 1;
+	            	              "hover_highlight" = true;
+	            	              "scale" = 1;
+	            	              "show_on_workspace_switch" = true;
+	            	              "border_width" = 1;
+	            	              "capsule" = true;
+	            	              "end" = [
+	            	                "tray"
+	            	                "group:g2"
+	            	                "session"
+	            	              ];
+	            	              "panel_overlap" = 0;
+	            	              "radius_top_left" = 0;
+	            	              "smart_auto_hide" = false;
+	            	              "border" = "primary";
+	            	              "capsule_border" = "on_primary_container";
+	            	              "layer" = "top";
+	            	              "radius_bottom_right" = 10;
+	            	              "capsule_group" = [
+	            	                {
+	            	                  "border" = "primary";
+	            	                  "enabled" = true;
+	            	                  "members" = [
+	            	                    "color_picker"
+	            	                    "screenshot"
+	            	                    "keyboard_layout"
+	            	                    "notifications"
+	            	                    "clipboard"
+	            	                    "network"
+	            	                    "bluetooth"
+	            	                    "volume"
+	            	                    "battery"
+	            	                  ];
+	            	                  "opacity" = 1;
+	            	                  "padding" = 6;
+	            	                  "radius" = 8;
+	            	                  "accordion" = false;
+	            	                  "border_width" = 1;
+	            	                  "fill" = "surface_container";
+	            	                  "id" = "g2";
+	            	                  "widget_spacing" = 5;
+	            	                  "accordion_direction" = "end";
+	            	                }
+	            	                {
+	            	                  "accordion" = false;
+	            	                  "border" = "primary";
+	            	                  "enabled" = true;
+	            	                  "fill" = "surface_container";
+	            	                  "padding" = 3;
+	            	                  "accordion_direction" = "end";
+	            	                  "border_width" = 1;
+	            	                  "id" = "g1";
+	            	                  "members" = [
+	            	                    "workspaces"
+	            	                    "active_window"
+	            	                  ];
+	            	                  "opacity" = 1;
+	            	                }
+	            	                {
+	            	                  "opacity" = 1;
+	            	                  "padding" = 3;
+	            	                  "radius" = 8;
+	            	                  "accordion" = false;
+	            	                  "fill" = "surface_container";
+	            	                  "id" = "g3";
+	            	                  "members" = [
+	            	                    "launcher"
+	            	                  ];
+	            	                  "accordion_direction" = "end";
+	            	                  "border" = "on_primary_container";
+	            	                  "border_width" = 1;
+	            	                  "enabled" = true;
+	            	                }
+	            	              ];
+	            	              "background_opacity" = 0.7999999523162842;
+	            	              "capsule_fill" = "surface_container";
+	            	              "capsule_padding" = 3;
+	            	              "margin_edge" = 0;
+	            	              "margin_opposite_edge" = 0;
 	            	            };
-	            	            "show_app_actions" = false;
-	            	            "categories" = true;
-	            	            "category_icons_only" = true;
-	            	            "colorize_icons" = false;
-	            	            "fetch_exchange_rates" = true;
-	            	            "show_navigation_labels" = true;
-	            	            "show_settings_button" = true;
-	            	            "sort_by_usage" = false;
-	            	            "default_view" = "all";
-	            	            "ignore_mouse" = false;
-	            	            "layout" = "full";
-	            	            "pinned" = [];
-	            	            "show_session_button" = true;
-	            	            "track_usage" = false;
-	            	            "width" = 560;
-	            	            "dmenu" = {};
-	            	            "app_grid" = true;
-	            	            "auto_paste" = "auto";
-	            	            "compact" = false;
 	            	          };
-	            	          "window_switcher" = {
-	            	            "show_count" = true;
-	            	            "style" = "compact";
-	            	            "colorize_icons" = true;
-	            	            "current_workspace_only" = false;
-	            	            "mru" = true;
-	            	            "show_all_outputs" = true;
-	            	            "show_app_icon" = true;
-	            	            "show_caption" = true;
+	            	          "calendar" = {
+	            	            "event_date_format" = "%A %e %B";
+	            	            "event_time_format" = "%H:%M";
+	            	            "refresh_minutes" = 15;
+	            	            "reminders" = {
+	            	              "default_lead_minutes" = 10;
+	            	              "enabled" = true;
+	            	              "use_event_reminders" = true;
+	            	              "all_day_digest_time" = "09:00";
+	            	            };
+	            	            "dedupe_events" = false;
+	            	            "dedupe_ignore_patterns" = [];
+	            	            "enabled" = false;
 	            	          };
-	            	          "clipboard_confirm_clear_history" = true;
-	            	          "polkit_agent" = false;
-	            	          "polkit_colorize_icons" = false;
-	            	          "shared_gl_context" = true;
-	            	          "time_format" = "{:%H:%M}";
-	            	          "umbriel_overview_close_on_launch_enabled" = false;
-	            	          "panel" = {
-	            	            "transparency_mode" = "soft";
-	            	            "open_near_click_control_center" = false;
-	            	            "floating_layer" = "overlay";
-	            	            "open_near_click_clipboard" = false;
-	            	            "wallpaper_placement" = "attached";
-	            	            "wallpaper_position" = "auto";
-	            	            "border_color" = "outline_variant";
-	            	            "borders" = true;
-	            	            "launcher_position" = "auto";
-	            	            "open_near_click_launcher" = false;
-	            	            "polkit_placement" = "floating";
-	            	            "clipboard_placement" = "floating";
-	            	            "clipboard_position" = "center";
-	            	            "control_center_placement" = "floating";
-	            	            "control_center_position" = "auto";
-	            	            "launcher_placement" = "floating";
-	            	            "list_item_background" = false;
-	            	            "polkit_position" = "center";
-	            	            "wallpaper_show_names" = true;
+	            	          "dock" = {
+	            	            "radius_bottom_right" = 16;
+	            	            "smart_auto_hide" = false;
+	            	            "active_monitor_only" = false;
 	            	            "border_width" = 0;
-	            	            "floating_offset" = 8;
-	            	            "open_near_click_session" = true;
-	            	            "open_near_click_wallpaper" = false;
-	            	            "session_placement" = "floating";
-	            	            "session_position" = "auto";
+	            	            "inactive_scale" = 0.8500000238418579;
+	            	            "show_running" = true;
+	            	            "auto_hide_reveal_delay_ms" = 250;
+	            	            "background_opacity" = 0.8799999952316284;
+	            	            "enabled" = false;
+	            	            "position" = "bottom";
+	            	            "radius_top_right" = 16;
+	            	            "show_dots" = false;
+	            	            "layer" = "top";
+	            	            "magnification" = true;
+	            	            "magnification_scale" = 1.4500000476837158;
+	            	            "auto_hide" = false;
+	            	            "radius" = 16;
+	            	            "icon_saturation" = 1;
+	            	            "inactive_opacity" = 0.8500000238418579;
+	            	            "item_spacing" = 6;
+	            	            "launcher_custom_image" = "";
+	            	            "main_axis_padding" = 16;
+	            	            "margin_edge" = 0;
+	            	            "icon_shadow" = false;
+	            	            "reserve_space" = true;
+	            	            "border" = "outline_variant";
+	            	            "compositor_blur" = false;
+	            	            "radius_top_left" = 16;
 	            	            "shadow" = true;
+	            	            "show_instance_count" = true;
+	            	            "active_opacity" = 1;
+	            	            "active_scale" = 1;
+	            	            "colorize_icons" = false;
+	            	            "cross_axis_padding" = 8;
+	            	            "icon_size" = 48;
+	            	            "launcher_icon" = "grid-dots";
+	            	            "launcher_position" = "none";
+	            	            "pinned" = [
+	            	            ];
+	            	            "concave_edge_corners" = false;
+	            	            "launcher_custom_image_colorize" = false;
+	            	            "margin_ends" = 0;
+	            	            "radius_bottom_left" = 16;
 	            	          };
-	            	          "button_borders" = true;
-	            	          "clipboard_enabled" = true;
-	            	          "clipboard_keep_from_closed_apps" = true;
-	            	          "setup_wizard_enabled" = true;
-	            	          "show_close_buttons" = true;
-	            	          "umbriel_overview_type_to_launch_enabled" = false;
-	            	          "animation" = {
+	            	          "wallpaper" = {
+	            	            "sync_transitions" = true;
+	            	            "transition_duration" = 1500;
+	            	            "transition_on_startup" = false;
+	            	            "directory_dark" = "";
+	            	            "directory_light" = "";
+	            	            "edge_smoothness" = 0.30000001192092896;
+	            	            "per_monitor_directories" = false;
+	            	            "transition" = [
+	            	              "crt"
+	            	            ];
+	            	            "automation" = {
+	            	              "pause_on_fullscreen" = false;
+	            	              "recursive" = false;
+	            	              "enabled" = false;
+	            	              "interval_seconds" = 1800;
+	            	              "order" = "random";
+	            	            };
+	            	            "directory" = "";
 	            	            "enabled" = true;
-	            	            "speed" = 1;
+	            	            "fill_color" = "";
+	            	            "fill_mode" = "crop";
 	            	          };
-	            	          "mpris" = {
-	            	            "blacklist" = [];
-	            	          };
-	            	          "clipboard_image_action_command" = "";
-	            	          "disable_mipmaps" = false;
-	            	          "input_borders" = true;
-	            	          "settings_window_translucent" = true;
-	            	        };
 	            	      };
 	            	    };
 }

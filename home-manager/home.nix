@@ -32,6 +32,7 @@
   		mntsda1_2 = "mount /dev/sda1 /mount/point2";
   		mntsda1_3 = "mount /dev/sda1 /mount/point3";
   		rb = "cd ~/my_nixos_config && ./rebuild.nu -f";
+                lsgens = "sudo nix-env --profile /nix/var/nix/profiles/system --list-generations";
                 pwoeroff = "poweroff";
                 start = "hyprland";
                 xopen = "xdg-open";
