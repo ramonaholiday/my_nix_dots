@@ -167,11 +167,10 @@
 	    ];
           };
 
-          /*services.power-profiles-daemon = {
-            enable = true;
-          };*/
-          services.tuned.enable = true;
-          services.upower.enable = true;
+	#services.power-profiles-daemon.enable = true;
+	services.tuned.enable = true;
+	services.upower.enable = true;
+	documentation.doc.enable = false;
 
 	#DO NOT CHANGE THE USERNAME
 	#DO NOT CHANGE THE USERNAME
@@ -274,7 +273,6 @@
 		pfetch
 		python3
 		qbittorrent
-		ranger
 		sl
 		supertux
 		supertuxkart

@@ -33,13 +33,11 @@
   		mntsda1_3 = "mount /dev/sda1 /mount/point3";
   		rb = "cd ~/my_nixos_config && ./rebuild.nu -f";
                 pwoeroff = "poweroff";
-                vim = "nvim";
                 xopen = "xdg-open";
   	};
   initContent = ''
   	PROMPT=""$'\n'" %~ "$'\n'" > "
-  	figlet -m smushmode zsh
-  	cowsay -f tux Welcome to Zsh!
+  	fortune | cowsay -f tux
   '';
   	#zprof.enable = true;
   };
@@ -52,7 +50,7 @@
   	./hyprland.nix
   	./themes.nix
         ./kitty.nix
-        ./noctalia.nix
+        ./noctalia1.nix
   ];
   
   services.hyprpolkitagent.enable = true;
