@@ -38,7 +38,7 @@
   services.displayManager = {
   	defaultSession = "hyprland";
   	sddm = {
-  		enable = true;
+  		enable = false;
   		theme = "catppuccin-mocha-mauve";
   		wayland.enable = true;
   	};
@@ -265,8 +265,6 @@
 		luciole
 		mako
 		micro
-		vim
-		vimPlugins.auto-pairs
 		nix-search-tv
 		nushell
 		papirus-icon-theme
@@ -281,17 +279,20 @@
 		tty-clock
 		unzip
 		usbutils
+		vim
+		vimPlugins.auto-pairs
 		vlc
 		vmpk
 		wget
 		wine
-		wl-clipboard
 		xwayland-satellite
                 file
                 fortune
                 hyprsunset
                 nix-converter
                 virtualbox
+                wl-clipboard
+                xinit
 		(pkgs.catppuccin-sddm.override {
 			flavor = "mocha";
 			accent = "mauve";
