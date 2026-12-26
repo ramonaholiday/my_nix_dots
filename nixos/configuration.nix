@@ -1,4 +1,4 @@
-{ config, pkgs, inputs, ... }:
+{ config, pkgs, inputs, lib, ... }:
 
 {
 
@@ -167,7 +167,7 @@
 	    ];
           };
 
-	#services.power-profiles-daemon.enable = true;
+	services.power-profiles-daemon.enable = lib.mkDefault true;
 	services.tuned.enable = true;
 	services.upower.enable = true;
 	documentation.doc.enable = false;
