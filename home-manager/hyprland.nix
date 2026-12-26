@@ -9,7 +9,7 @@ let
 		})
 		
 		local terminal    = "kitty"
-		local fileManager = "luciole"
+		local fileManager = "pcmanfm"
 		local menu = "fuzzel"
 		local browser1 = "librewolf"
 		local browser2 = "chromium"

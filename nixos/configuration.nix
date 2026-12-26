@@ -267,7 +267,8 @@
 		micro
 		nix-search-tv
 		nushell
-		papirus-icon-theme
+                papirus-icon-theme
+                pcmanfm
 		pfetch
 		python3
 		qbittorrent
