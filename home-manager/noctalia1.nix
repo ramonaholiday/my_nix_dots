@@ -237,7 +237,7 @@
 							      "focused_color" = "secondary";
 							      "occupied_color" = "primary";
 							      "show_glyph" = false;
-							      "style" = "focus_hint";
+							      "style" = "minimal";
 							      "type" = "workspaces";
 							      "capsule_border_width" = 2;
 							    };
